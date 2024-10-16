@@ -6,13 +6,12 @@
 En forloop är utförandet av en process över flera iterationer.   
 I houdini:s SOP består en forloop av ett block med en begin och end nod (input och output). 
 
-<img src="https://github.com/user-attachments/assets/f79412c0-2900-428f-b0c8-666f894f8a89" align="right" width="250">
-
-
 Det finns två typer av gathermetoder:
 
 - Feedback Each Iteration  
 - Merge Each Iteration
+
+<img src="https://github.com/user-attachments/assets/f79412c0-2900-428f-b0c8-666f894f8a89" align="right" width="250">
 
 **Feedback** menas att när iterationen når slutet förs resultatet tillbaka till  
 början och processas igen.  
