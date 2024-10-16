@@ -10,7 +10,7 @@ Det finns två typer av gathermetoder:
 - Feedback Each Iteration  
 - Merge Each Iteration
 
-<img src="https://github.com/user-attachments/assets/7170dbe8-cbb8-4b1a-8aed-6fb13f28af6c" align="right" width="500">
+
 
 **Feedback** menas att när iterationen når slutet förs resultatet tillbaka till  
 början och processas igen.  
@@ -19,6 +19,7 @@ början och processas igen.
 **Merge** börjar varje iteration på nytt och mergar ihop resultaten istället.   
 	Anändbart om du ska skapa ett antal geometrier med variationer för varje iteration, ex. stenar med noise offset baserat på iterationen.
 
+<img src="https://github.com/user-attachments/assets/7170dbe8-cbb8-4b1a-8aed-6fb13f28af6c" align="right" width="500">
 ## ForEach
 
 I en ForLoop bestämmer du själv hur många iterationer som ska genomföras, medan i en ForEach loopar den över varje enskilt geometriskt element. Det finns överlag fyra stycken ForEach-block presets du kan lägga ner;
