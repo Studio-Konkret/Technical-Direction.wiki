@@ -45,7 +45,11 @@ Dessa är de mer vanligt använda microsolvers
   * Var försiktig med denna eftersom den har risk att exponentiellt öka antalet partiklar och krasha programmet om du inte ställer in särsklida omständigheter för replikeringen samt antalet
 
 Microsolvers pluggar du in på två sätt, antingen mergar du ihop dem, då utvärderas de från vänster till höger av inkopplingsordningen i en merge, eller så kopplar du dem efter varandra, och då utvärderas dem från upp till ner. Det är bara en smaksak hur du vill lägga upp det.
+
 ![order_01](https://github.com/user-attachments/assets/2055b77c-dc0f-4a4d-95f9-0c7469d1edbd)
+
+&nbsp;
+
 ![pop_order_02](https://github.com/user-attachments/assets/7dc93991-645d-44bd-96b6-615141cc8e48)
 
 
@@ -78,3 +82,5 @@ POP-systemet har ett antal redan deklarerade attribut du kan läsa eller skriva 
 https://wiki.johnkunz.com/index.php?title=VEX_Attribute_Glossary#DOP_Particle_Attributes
 
 https://tokeru.com/cgwiki/HoudiniDops.html#pops 
+
+https://www.sidefx.com/docs/houdini/dopparticles/index.html
