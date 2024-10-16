@@ -57,27 +57,38 @@ Noder för att automatisera vissa flerstegsprocesser. TOPs används främst vid 
 
 ***
 
+
 # Flaggor
+
+<img src="https://github.com/user-attachments/assets/0b240ec1-642f-4758-8cba-acdf39d5a72d" align="right" width="200">
 
 När du vill att en nod ska synas i viewporten måste du klicka i Display-flaggan. Detta gör du genom at hovra över noden och klicka på det blåa ögat.   
 De flaggor du kan använda på SOP-noder är följande:
 
 ## **Display**
 
+<img src="https://github.com/user-attachments/assets/fde1af92-062c-4df4-b23b-c64a2c885781" align="right" width="100">
+
 Kortkommando: R  
 Syfte: Noden syns i viewporten och i rendering.
 
 ## **Template**
+
+<img src="https://github.com/user-attachments/assets/5c3ef17c-6df5-4099-9e59-bde5fa873eab" align="right" width="100">
 
 Kortkommando: E  
 Syfte: Noden syns som ghostad wireframe. Du kan ha en nod displayad, och en annan som template, för att se båda samtidigt.
 
 ## **Selectable Template**
 
+<img src="https://github.com/user-attachments/assets/b53c50fd-0796-4edd-871c-077f91094c95" align="right" width="100">
+
 Kortkommando: W  
 Syfte: Precis samma som som vanlig template, förutom att du ser noden som om den vore fullt displayad.
 
 ## **Bypass**
+
+<img src="https://github.com/user-attachments/assets/63154112-3c72-4dc9-bdc0-e1cc3bc5db8a" align="right" width="100">
 
 Kortkommando: Q/B  
 Syfte: Noden ignoreras.
