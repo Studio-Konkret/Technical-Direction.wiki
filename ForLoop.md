@@ -41,7 +41,7 @@ I en ForLoop bestämmer du själv hur många iterationer som ska genomföras, me
 ## Metadata
 
 
-<img src="https://github.com/user-attachments/assets/29df37c7-0c85-4cdb-902c-f4df22bdc00a" align="center">
+<img src="https://github.com/user-attachments/assets/29df37c7-0c85-4cdb-902c-f4df22bdc00a" align="right">
 
 Alla ForLoopar ger möjlighet till att komma åt metadata. Den metadatan som förmodligen är mest relevant för de flesta är “iteration”. Det är alltså ett detail attribut som representerar iterationsnumret för varje omgång. Metadatan genereras från en nod som skapas från en knapp på “Begin” noden som heter “Create Meta Import Node”. För att komma åt iterations-attributet och föra in det i en parameter, ex. i Offset i en mountain, kan vi skriva:
 
