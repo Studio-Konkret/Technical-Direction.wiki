@@ -49,6 +49,8 @@ Alla ForLoopar ger möjlighet till att komma åt metadata. Den metadatan som fö
 
 Första delen är pathen till noden vi vill åt (en punkt betyder “innuti den här noden” och två punkter betyder “ett steg ovanför”, alltså platsen där mountain-noden befinner sig). Därefter namnet på attributet vi vill åt, i detta fall “iteration”. Och till sist väljer vi vilken komponent vi vill åt. Om attributet hade varit en vektor kan vi specificera vilken vektor-komponent vi vill åt genom att skriva 0, 1, eller 2\. Men eftersom iteration är en integer så skriver vi bara 0 som betyder “första komponenten”.
 
+### Tips:
+
 Det kan vara lite omständigt att behöva skriva in pathen till noden varje gång vi ska referera till attributet så om man vill kan man göra det på ett lite lättare sätt genom en Spare Input.
 
 <img src="https://github.com/user-attachments/assets/0ccb148a-7ce3-435f-85c8-5a2f2f3caa18" align="center" width="250">
