@@ -10,7 +10,7 @@ Det finns två typer av gathermetoder:
 - Feedback Each Iteration  
 - Merge Each Iteration
 
-<img src="https://github.com/user-attachments/assets/7170dbe8-cbb8-4b1a-8aed-6fb13f28af6c" align="right" width="500">
+<img src="https://github.com/user-attachments/assets/7170dbe8-cbb8-4b1a-8aed-6fb13f28af6c" align="right" width="700">
 
 **Feedback** menas att när iterationen når slutet förs resultatet tillbaka till  
 början och processas igen.  
