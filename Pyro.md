@@ -75,3 +75,12 @@ Likt alla andra simuleringssystem kan du lägga till extra microsolvers för att
 * Gas Curve Force  
   * Fungerar som POP Curve Force
 
+## Resources:
+
+https://www.sidefx.com/docs/houdini/pyro/intro.html
+
+https://www.sidefx.com/docs/houdini/nodes/sop/pyrosource.html
+
+https://www.sidefx.com/docs/houdini/pyro/index.html 
+
+https://www.youtube.com/watch?v=iD9e5V3dIIg (Pyro Comparison)
