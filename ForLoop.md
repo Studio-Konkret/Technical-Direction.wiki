@@ -1,6 +1,6 @@
 ## ForLoop
 
-<img src="https://github.com/user-attachments/assets/f79412c0-2900-428f-b0c8-666f894f8a89" align="right" width="200">
+<img src="https://github.com/user-attachments/assets/f79412c0-2900-428f-b0c8-666f894f8a89" align="right" width="250">
 
 En forloop är utförandet av en process över flera iterationer.   
 I houdini:s SOP består en forloop av ett block med en begin och end nod (input och output). 
@@ -10,7 +10,6 @@ Det finns två typer av gathermetoder:
 - Feedback Each Iteration  
 - Merge Each Iteration
 
-<img src="https://github.com/user-attachments/assets/7170dbe8-cbb8-4b1a-8aed-6fb13f28af6c" align="right" width="200">
 
 **Feedback** menas att när iterationen når slutet förs resultatet tillbaka till  
 början och processas igen.  
@@ -19,7 +18,7 @@ början och processas igen.
 **Merge** börjar varje iteration på nytt och mergar ihop resultaten istället.   
 	Anändbart om du ska skapa ett antal geometrier med variationer för varje iteration, ex. stenar med noise offset baserat på iterationen.
 
-
+<img src="https://github.com/user-attachments/assets/7170dbe8-cbb8-4b1a-8aed-6fb13f28af6c" align="center" width="750">
 
 
 ## ForEach
@@ -52,11 +51,11 @@ Första delen är pathen till noden vi vill åt (en punkt betyder “innuti den 
 
 Det kan vara lite omständigt att behöva skriva in pathen till noden varje gång vi ska referera till attributet så om man vill kan man göra det på ett lite lättare sätt genom en Spare Input.
 
-<img src="https://github.com/user-attachments/assets/0ccb148a-7ce3-435f-85c8-5a2f2f3caa18" align="right" width="250">
-<img src="https://github.com/user-attachments/assets/1e8f3180-9749-415e-8568-41746c0bfb01" align="right" width="250">
-<img src="https://github.com/user-attachments/assets/a867732a-8f74-4642-b709-86b0c716bc97" align="right">
+<img src="https://github.com/user-attachments/assets/0ccb148a-7ce3-435f-85c8-5a2f2f3caa18" align="center" width="250">
+<img src="https://github.com/user-attachments/assets/1e8f3180-9749-415e-8568-41746c0bfb01" align="center" width="250">
+<img src="https://github.com/user-attachments/assets/a867732a-8f74-4642-b709-86b0c716bc97" align="center">
 
-Klickar du på det lilla kugghjulet längst upp till höger kan du klicka i “Add Spare Input”. Då skapas en ny parameter längst ner där du kan bara drag and droppa metadata-noden. Detta ger dig möjlighet att skriva detail(-1,”iteration”,0) istället för hela pathen.
+Klickar du på det lilla kugghjulet längst upp till höger kan du klicka i “Add Spare Input”. Då skapas en ny parameter längst ner där du kan bara drag-and-droppa metadata-noden. Detta ger dig möjlighet att skriva detail(-1,”iteration”,0) istället för hela pathen.
 
 Så det som händer nu är att Offset parametern ändrar sitt värde för varje iteration så att varje iteration får varierande resultat  
 
