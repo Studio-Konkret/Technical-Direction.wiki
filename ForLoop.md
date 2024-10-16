@@ -20,6 +20,7 @@ början och processas igen.
 	Anändbart om du ska skapa ett antal geometrier med variationer för varje iteration, ex. stenar med noise offset baserat på iterationen.
 
 <img src="https://github.com/user-attachments/assets/7170dbe8-cbb8-4b1a-8aed-6fb13f28af6c" align="right" width="500">
+
 ## ForEach
 
 I en ForLoop bestämmer du själv hur många iterationer som ska genomföras, medan i en ForEach loopar den över varje enskilt geometriskt element. Det finns överlag fyra stycken ForEach-block presets du kan lägga ner;
