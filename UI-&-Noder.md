@@ -1,0 +1,88 @@
+# När du startar Houdini
+
+… möts du av de tre viktigaste panelerna: Nod-nätverket, parameterfönstret och viewporten. Parametrarna speglar de inställningar du kan ändra på noden du har selectat i nätverksfönstret och viewporten visar resulatet.   
+Nu befinner vi oss i OBJ-kontexten. För att utföra geometriska processer kan vi börja med att hovra musen över nätverkfönstret, tryck TAB för att få upp listan med noder du kan lägga ner, och skriv “geo” och tryck ENTER. 
+
+<img src="https://github.com/user-attachments/assets/768317f6-5e12-42c4-ac11-70b348be6646">
+
+<img src="https://github.com/user-attachments/assets/2cce6fce-6136-47da-b048-f3d2aff523d0">
+
+***
+
+# Context-systemet
+
+Houdinis kontext-system separerar olika arbetsuppgifter i olika arbetsmiljöer. (Tänk skillnaden mellan Shader Graph och Geometry nodes i Blender).
+
+Dessa kontexter innefattar:
+
+## **Object (OBJ)**
+
+Här är scenen där du sätter ihop allt som ska synas i bild, geometri, ljussättning etc. OBS. detta är INTE 
+
+## **Geometry (SOP)**
+
+Detta är den kontext de flesta håller sig till majoriteten av tiden. Här skapar och manipulerar du geometri och utför processer som påverkar dessa. Modelerings-kontexten kan man se det som.
+
+## **Dynamics (DOP)**
+
+Simulerings-kontexten
+
+## **Shading (SHOP/MAT)**
+
+SHOP och MAT är båda kontexter för shading. MAT har ersatt SHOP för att efterlikna VOP-kontexten.
+
+## **Rendering (ROP)**
+
+Här kan du använda dig av renderingsnoder ex. Mantra, Redshift, Octane etc. för att exportera ditt verk. Vissa ROP noder finns även i SOP för att exportera geometrisk data, t.ex. ROP Geometry Output, ROP Alembic osv.
+
+## **Compositing (COP/Copernicus)**
+
+Där du manipulerar bilder. Kan användas både till compositing eller för att skapa texturer. Copernicus är det nya systemet från och med 20.5
+
+## **VEX (VOP)**
+
+VOPs är nodbaserad kodning och använder sig av VEX-språket. VOP noder går även att använda för shading-syften.
+
+## **Channel (CHOP)**
+
+Används för att påverka animationsdata. Ett exempel på applikation är att lägga animationseffekter på redan existerande keyframes, t.ex. spring, jiggle, smoothing etc. Kan även användas för att bygga constraints mellan flera kanaler.
+
+## **Layout (LOP)**
+
+Uppfyller samma syfte som OBJ-kontexten. Är ett nyare assemble/layout miljö som är kompatibelt med USD-workflowet och låser upp möjlighet att rendera i den nya Karma renderaren.
+
+## **Tasks (TOP)**
+
+Noder för att automatisera vissa flerstegsprocesser. TOPs används främst vid exportering och caching. Även mycket effektivt för att generera wedges, dvs. massa olika varianter på geometrier. En applikation skulle kunna vara att du bygger ett system som skapar en version av en geometri, sätter in den i en turntable, renderar, lägger upp den på FrameIO och skickar mail till kunden, allt i ett knapptryck.
+
+***
+
+# Flaggor
+
+När du vill att en nod ska synas i viewporten måste du klicka i Display-flaggan. Detta gör du genom at hovra över noden och klicka på det blåa ögat.   
+De flaggor du kan använda på SOP-noder är följande:
+
+## **Display**
+
+Kortkommando: R  
+Syfte: Noden syns i viewporten och i rendering.
+
+## **Template**
+
+Kortkommando: E  
+Syfte: Noden syns som ghostad wireframe. Du kan ha en nod displayad, och en annan som template, för att se båda samtidigt.
+
+## **Selectable Template**
+
+Kortkommando: W  
+Syfte: Precis samma som som vanlig template, förutom att du ser noden som om den vore fullt displayad.
+
+## **Bypass**
+
+Kortkommando: Q/B  
+Syfte: Noden ignoreras.
+
+## **Info**
+
+Kortkommando: Mittenmusklick  
+Syfte: Visa information om noden. Antal element, attribut, grupper, cooking time osv. ~~Inte riktigt en flagga på samma sätt men knappen ligger på samma ställe.~~  
