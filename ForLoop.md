@@ -52,10 +52,9 @@ Första delen är pathen till noden vi vill åt (en punkt betyder “innuti den 
 
 Det kan vara lite omständigt att behöva skriva in pathen till noden varje gång vi ska referera till attributet så om man vill kan man göra det på ett lite lättare sätt genom en Spare Input.
 
-
-<img src="https://github.com/user-attachments/assets/a867732a-8f74-4642-b709-86b0c716bc97" align="right">
-<img src="https://github.com/user-attachments/assets/1e8f3180-9749-415e-8568-41746c0bfb01" align="right" width="250">
 <img src="https://github.com/user-attachments/assets/0ccb148a-7ce3-435f-85c8-5a2f2f3caa18" align="right" width="250">
+<img src="https://github.com/user-attachments/assets/1e8f3180-9749-415e-8568-41746c0bfb01" align="right" width="250">
+<img src="https://github.com/user-attachments/assets/a867732a-8f74-4642-b709-86b0c716bc97" align="right">
 
 Klickar du på det lilla kugghjulet längst upp till höger kan du klicka i “Add Spare Input”. Då skapas en ny parameter längst ner där du kan bara drag and droppa metadata-noden. Detta ger dig möjlighet att skriva detail(-1,”iteration”,0) istället för hela pathen.
 
