@@ -1,3 +1,5 @@
+## Constraints
+
 * Cloth  
   * Gör att geometrin beter sig som tyg  
 * Pin  
@@ -37,7 +39,7 @@
   * Du kan välja vilket geometri den ska attachas till genom att antingen koppla in i Collision geo inputen eller specificera en SOP-path  
   * Constrainen kommer att behålla avståndet till geometrin, så om du vill ändra det kan du ta ner “Rest Scale” under Streching  
 * Shapematch (ARAP)  
-  * As Rigid As Possible och försöker se till att ingen bending eller stretching sker. Om geometrin innehåller många polygoner eller om det är för få Substeps finns det stor risk att den misslyckas. Därför är det rekommenderat att fylla geometrin med grain-partiklar, ta in dem i Shapematch, simulera och sedan använda “Vellum Transform Pieces” för att föra över transformationerna till original geometrin. Då krävs färre punkter och simuleringen blir snabbare och mer stabil.  
+  * **A**s **R**igid **A**s **P**ossible och försöker se till att ingen bending eller stretching sker. Om geometrin innehåller många polygoner eller om det är för få Substeps finns det stor risk att den misslyckas att behålla formen. Därför är det rekommenderat att fylla geometrin med grain-partiklar, ta in dem i Shapematch, simulera och sedan använda “Vellum Transform Pieces” för att föra över transformationerna till original geometrin. Då krävs färre punkter och simuleringen blir snabbare och mer stabil. (Se: https://www.sidefx.com/docs/houdini/vellum/shapematching.html#sphere-packing)  
 * Weld  
   * Inte riktigt en constraint utan mer ett sätt för vellum att räkna två punkter som en punkt.  
   * Bra om du använt en edge fracture och vill att geometrin ska sitta ihop tills de breakar.  
@@ -51,3 +53,9 @@
 * Resultatet av en vellum simulering är mycket beroende av geometrins upplösning samt antalet substeps och beteendet på constraints kan ändras drastiskt. T.ex. en tygbit med stretchstiffness på max och hög polycount kan stretchas med för få substeps.  
 * Vellum kan ibland ha lite svårt med kollision och om en punkt hamnar inuti ett kollisionsobjekt kan den fastna där.  
 * Eftersom vellum simulerar över punkter har du möjlight att använda dig av POP microsolvers, t.ex. POP Wind.
+
+### Resources:
+
+https://www.sidefx.com/docs/houdini/vellum/index.html
+
+https://tokeru.com/cgwiki/HoudiniVellum.html
