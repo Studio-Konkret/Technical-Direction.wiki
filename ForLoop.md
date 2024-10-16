@@ -1,7 +1,7 @@
 ## ForLoop
 
 
-<img src="https://github.com/user-attachments/assets/7170dbe8-cbb8-4b1a-8aed-6fb13f28af6c" align="right" width="750">
+<img src="https://github.com/user-attachments/assets/7170dbe8-cbb8-4b1a-8aed-6fb13f28af6c" align="right" width="500">
 
 En forloop är utförandet av en process över flera iterationer.   
 I houdini:s SOP består en forloop av ett block med en begin och end nod (input och output). 
