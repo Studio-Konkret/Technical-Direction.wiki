@@ -67,3 +67,19 @@ Ett exempel är med Sweep noden som automatiskt läser in `f@pscale` för att sk
 ## Geometry Spreadsheet
 En lista över alla punkter/polygoner med alla attribut och dess värden.
 <img src ="https://github.com/user-attachments/assets/04309182-c499-4643-9a16-0debb8265624" align="right" width="600">
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+## Resources
+
+https://www.sidefx.com/docs/houdini/model/attributes.html#geometry-components
+
+https://wiki.johnkunz.com/index.php?title=VEX_Attribute_Glossary
