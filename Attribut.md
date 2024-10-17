@@ -63,3 +63,7 @@ Attribut är väldigt användbara om du vill att en nods effekt ska olika skalor
 
 ### Ge kurvor tjocklek
 Ett exempel är med Sweep noden som automatiskt läser in `f@pscale` för att skala radien per punkt längst kurvan. Ett vanligt workflow med kurvor är att använda Resample SOP på en kurva och klicka i "Curve U". Då genereras attributet `f@curveu` som är ett värde som går från 0 till kurvans start, till 1 vid kurvans slut. Detta attribut kan du ta till en Attribute Remap SOP där du väljer curveu som "Original Name" och pscale i "New Name" och på så sätt kan du mappa om värdet för att skala radien längst kurvan med hjälp av rampen. Och därefter kopplar du till en Sweep.
+
+## Geometry Spreadsheet
+En lista över alla punkter/polygoner med alla attribut och dess värden.
+<img src ="https://github.com/user-attachments/assets/04309182-c499-4643-9a16-0debb8265624" align="right" width="600">
