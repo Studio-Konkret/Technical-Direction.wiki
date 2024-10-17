@@ -1,0 +1,29 @@
+## Grundläggande Geometri
+* Box
+* Sphere
+* Torus
+* Grid
+* Circle
+* Line
+
+## Enkla SOP-noder
+* **Transform** – Flytta, skala, rotera
+* **Group** – Grupper polygoner eller punkter
+* **Merge** – Lägg ihop flera noder
+* **Blast** – Ta bort geometri
+* **Delete** – Som blast med lite fler alternativ
+* **Null** – En tom node för organisering och output
+* **PolyExtrude** – Extrude
+* **Polybevel** – Polybevel
+* **Drawcurve** – rita en kurva på ett plan eller geometri
+* **Resample** – Ändra antalet punkter på en polyline
+* **Edit** – Enklare modellering
+* **Polywire** – Göra om en polyline till geometri
+* **Convert** – konvertera en typ av geometri till en annan tex nurbs till polys
+* **Mountian** – Enklare displacment i normalernas riktning med noise
+* **Color** – Färg, constant, slumpvis eller baserad på attribut
+* **Attribute create** – Skapa ett attribut
+* **Attribute randomize** - Ge att attribut ett slumpvis värde
+* **Attribute noise** – Använda en noise funktion för att ge ett attribut ett slumpvis värde
+* **Scatter** – Skapa punkter på en geometri
+* **Copy to points** – Kopiera en geometri (input 1) till punkter (input 2)
