@@ -18,7 +18,7 @@
 * **Drawcurve** – rita en kurva på ett plan eller geometri
 * **Resample** – Ändra antalet punkter på en polyline
 * **Edit** – Enklare modellering
-* **Polywire** – Göra om en polyline till geometri
+* **Sweep** – Göra om en polyline till geometri
 * **Convert** – konvertera en typ av geometri till en annan tex nurbs till polys
 * **Mountian** – Enklare displacment i normalernas riktning med noise
 * **Color** – Färg, constant, slumpvis eller baserad på attribut
