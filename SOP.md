@@ -16,7 +16,7 @@
 * **PolyExtrude** – Extrude
 * **Polybevel** – Polybevel
 * **Drawcurve** – rita en kurva på ett plan eller geometri
-* **Resample** – Ändra antalet punkter på en polyline
+* **Resample** – Ändra antalet punkter längst en polyline
 * **Edit** – Enklare modellering
 * **Sweep** – Göra om en polyline till geometri
 * **Convert** – konvertera en typ av geometri till en annan tex nurbs till polys
