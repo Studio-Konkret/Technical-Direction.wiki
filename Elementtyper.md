@@ -1,3 +1,10 @@
+* **Point** - Grundläggande byggsten för att bygga geometri, har en vektor position.
+* **Vertex** - Liknande en punkt men har ingen egen position utan referar bara till en given punkt.
+Flera vertesies kan referara till samma punkt men en vertex kan aldrig referara till mer
+än en punkt.
+* **Primitive** - En grundläggande form, kan vara en polygon, en volym etc. men också en form av fördefinierat objekt t.ex en sfär eller packad geometri.
+
+
 <img src="https://github.com/user-attachments/assets/71b805d0-912d-4e80-a135-a840971bea22" align="right" width="500">
 
 
@@ -18,3 +25,9 @@ Bilderna till höger visar de element som bygger upp en polygonal geometri. En v
 &nbsp;
 
 ## Primitive Types
+* **Polygon** - Ett plan i 3d-space, bestående av referenser till flera vertecies, minst två.
+* **Polyline** - En Polygon med bara två vertecies. Ett streck/kurva.
+* **Packed Prims** - En geometri som fördefinierats och sparats och används som instans.
+* **Volume**
+   * **Fog** - Ett rasteriserat fält som beskriver en densitet (t.ex. ett moln)
+   * **SDF** - Ett rasteriserat fält som beskriver en yta där 0 är ytan, negativt är utsidan och positivt är insidan.
