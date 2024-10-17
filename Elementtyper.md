@@ -13,4 +13,8 @@ Bilderna till höger visar de element som bygger upp en polygonal geometri. En v
 
 &nbsp;
 
+&nbsp;
+
+&nbsp;
+
 ## Primitive Types
