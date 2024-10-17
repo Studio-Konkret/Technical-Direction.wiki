@@ -1,4 +1,7 @@
+
 ## Constraints
+
+<img src="https://github.com/user-attachments/assets/c3020914-35ac-4f1c-a95b-c3f109994dbf" align="right" width="300">
 
 * **Cloth**
   * Gör att geometrin beter sig som tyg  
@@ -16,6 +19,9 @@
 * **Pressure (Balloon)**
   * Skapar stretch-constraints som ständigt försöker behålla volymen. Om en del trycks ihop kommer en annan del att expandera.  
   * Används i samband med Cloth Constraint  
+
+<img src="https://github.com/user-attachments/assets/b2c373e4-25cc-45c9-b628-729b7aee9678" align="right" width="250">
+
 * **Struts (Softbody)**
   * Skapar stretch-constraints från varje punkt till en punkt på motsatt sida av geometrin för att ständigt försöka behålla formen.  
   * Används i samband med Cloth Constraint  
@@ -28,6 +34,9 @@
   * Pinnade punkter behåller sin orientation  
 * **String**
   * Fungerar på samma sätt som Hair, men har lite annorlunda preset-värden och de pinnade punkterna behåller inte sin orientation, utan kan roteras fritt.  
+
+<img src="https://github.com/user-attachments/assets/4ab0f9b3-16ab-45f6-8aa8-7795de1c1655" align="right" width="400">
+
 * **Grains**
   * Ingen constraint utan mer en configurering av hur Vellum hanterar punkterna.  
   * Punkterna kan kollidera med varandra och storleken är baserat på f@pscale  
