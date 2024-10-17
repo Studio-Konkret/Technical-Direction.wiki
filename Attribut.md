@@ -59,7 +59,7 @@ Vissa attribut har Houdini redan kännedom om hur de ska användas. Till exempel
 * Attribute Combine - Kombinerar två eller fler attribut genom addition, subtraktion multiplikation etc.
 
 ## Användningområden
-Attribut är väldigt användbara om du vill att en nods effekt ska olika skalor per punkt. 
+Attribut är väldigt användbara om du vill att en nods effekt ska ha olika skalor per punkt. 
 
 ### Ge kurvor tjocklek
 Ett exempel är med Sweep noden som automatiskt läser in `f@pscale` för att skala radien per punkt längst kurvan. Ett vanligt workflow med kurvor är att använda Resample SOP på en kurva och klicka i "Curve U". Då genereras attributet `f@curveu` som är ett värde som går från 0 till kurvans start, till 1 vid kurvans slut. Detta attribut kan du ta till en Attribute Remap SOP där du väljer curveu som "Original Name" och pscale i "New Name" och på så sätt kan du mappa om värdet för att skala radien längst kurvan med hjälp av rampen. Och därefter kopplar du till en Sweep.
