@@ -96,4 +96,4 @@ Syfte: Noden ignoreras.
 ## **Info**
 
 Kortkommando: Mittenmusklick  
-Syfte: Visa information om noden. Antal element, attribut, grupper, cooking time osv. ~~Inte riktigt en flagga på samma sätt men knappen ligger på samma ställe.~~  
+Syfte: Visa information om noden. Antal element, attribut, grupper, cooking time osv. ~~Inte riktigt en flagga på samma sätt men knappen ligger i samma radiala meny.~~  
