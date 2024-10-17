@@ -1,6 +1,6 @@
 ## Vad är attribut
 
-Attribut är värden som sparas över punkter, primitiver, vertecies eller hela objektet (see [[elementtyper]]). Attributet P, till exempel, beskriver positionen för varje punkt i 3D-space. 
+Attribut är värden som sparas över punkter, primitiver, vertecies eller hela objektet (se [[elementtyper]]). Attributet P, till exempel, beskriver positionen för varje punkt i 3D-space. 
 
 ## Datatyper
 * **Float** - Decimalvärde t.ex. 1.456
