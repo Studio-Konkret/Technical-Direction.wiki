@@ -1,50 +1,50 @@
 ## Constraints
 
-* Cloth  
+* **Cloth**
   * Gör att geometrin beter sig som tyg  
-* Pin  
+* **Pin**
   * Pinnade punkter behåller sin ursprungliga position  
   * Det finns tre typer av pins:  
     * Permanent: Hard Constraints och de pinnade punkterna inkluderas aldrig i simuleringen   
     * Stopped: Också hard constraints men de pinnade punkterna har möjlighet att bli frisläppta och dynamiska under simuleringen.  
     * Soft: Bildar stretchingsbara constraints  
   * Om du har animerad geometri kan du klicka i “Match Animation” för att de pinnade punkterna animeras under simuleringen  
-* Glue  
+* **Glue**
   * Constraints som gör att närliggande punkter hålls ihop  
   * Likt flera andra constraints kan man ge dem en breaking condition som gör att constrainen försvinner när den stretchas för mycket.  
     * Obs. mycket beroende av substeps  
-* Pressure (Balloon)  
+* **Pressure (Balloon)**
   * Skapar stretch-constraints som ständigt försöker behålla volymen. Om en del trycks ihop kommer en annan del att expandera.  
   * Används i samband med Cloth Constraint  
-* Struts (Softbody)  
+* **Struts (Softbody)**
   * Skapar stretch-constraints från varje punkt till en punkt på motsatt sida av geometrin för att ständigt försöka behålla formen.  
   * Används i samband med Cloth Constraint  
-* Tetrahedral (Softbody)  
+* **Tetrahedral (Softbody)**
   * Mer korrekt form av softbody. I det här fallet är det obligatoriskt att konvertera geometrin till tetrahedrons, vilket är att den genererar polygoner inuti geometrin.  
     * Du kan konvertera geometrin till tetrahedrons med en “Tet Conform”  
-* Hair  
+* **Hair**
   * För att simulera hår.  
   * Förväntar sig polylines  
   * Pinnade punkter behåller sin orientation  
-* String  
+* **String**
   * Fungerar på samma sätt som Hair, men har lite annorlunda preset-värden och de pinnade punkterna behåller inte sin orientation, utan kan roteras fritt.  
-* Grains  
+* **Grains**
   * Ingen constraint utan mer en configurering av hur Vellum hanterar punkterna.  
   * Punkterna kan kollidera med varandra och storleken är baserat på f@pscale  
-* Fluid  
+* **Fluid**
   * Ingen constraint på samma sätt som grains  
   * Punkter kan intersecta varandra och beter sig som vätska  
-* Attach to Geometry  
+* **Attach to Geometry**
   * Skapar constraints mellan vellum geometrin och valfri geometri.  
   * Du kan välja vilket geometri den ska attachas till genom att antingen koppla in i Collision geo inputen eller specificera en SOP-path  
   * Constrainen kommer att behålla avståndet till geometrin, så om du vill ändra det kan du ta ner “Rest Scale” under Streching  
-* Shapematch (ARAP)  
+* **Shapematch (ARAP)**
   * **A**s **R**igid **A**s **P**ossible och försöker se till att ingen bending eller stretching sker. Om geometrin innehåller många polygoner eller om det är för få Substeps finns det stor risk att den misslyckas att behålla formen. Därför är det rekommenderat att fylla geometrin med grain-partiklar, ta in dem i Shapematch, simulera och sedan använda “Vellum Transform Pieces” för att föra över transformationerna till original geometrin. Då krävs färre punkter och simuleringen blir snabbare och mer stabil. (Se: https://www.sidefx.com/docs/houdini/vellum/shapematching.html#sphere-packing)  
-* Weld  
+* **Weld**
   * Inte riktigt en constraint utan mer ett sätt för vellum att räkna två punkter som en punkt.  
   * Bra om du använt en edge fracture och vill att geometrin ska sitta ihop tills de breakar.  
   * Vellum post-process kan ta hänsyn till weldade punkter och se till att de fusas ihop, och koppla ifrån om weld-attributet har breakat.  
-* Stitch  
+* **Stitch**
   * Skapar stretch-constraints som håller ihop punker i samma geometri.  
   * Behöver inte vara polygonalt kopplade.
 
