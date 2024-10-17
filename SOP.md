@@ -8,7 +8,7 @@
 
 ## Enkla SOP-noder
 * **Transform** – Flytta, skala, rotera
-* **Group** – Grupper polygoner eller punkter
+* **Group** – Gruppera polygoner eller punkter
 * **Merge** – Lägg ihop flera noder
 * **Blast** – Ta bort geometri
 * **Delete** – Som blast med lite fler alternativ
