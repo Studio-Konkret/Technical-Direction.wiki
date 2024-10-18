@@ -48,7 +48,9 @@ Lägg ner en transform. Skriv in expressionen $T i Y Rotation för att få input
 
 ## **Parameters**
 
-I mitten är listan med HDAns parametrar, till vänster är de olika formerna av parametrar eller parameterobjekt du kan skapa, och till höger är inställningarna för parametrarna.
+<img src="https://github.com/user-attachments/assets/c06a1c5c-3248-4772-9d8e-798143a97f1a" align="right" width="400">
+
+I mitten är listan med HDA:ns parametrar, till vänster är de olika formerna av parametrar eller parameterobjekt du kan skapa, och till höger är inställningarna för parametrarna.
 
 För att skapa en parameter drar du över en datatyp från väster till root.
 
@@ -56,15 +58,37 @@ Sätt namn och label. Namn läses internt för att hålla reda på parametrarna,
 
 Om vi nu gör en turntable skulle det passa med en Float för att bestämma hastigheten på rotationen. Namnge den “speed” och label “Speed”.
 
+<img src="https://github.com/user-attachments/assets/acdb50d4-17b9-4fba-bcfd-703b3e50cd30" align="right" width="400">
+
 Tryck Apply för att applicera dina ändringar på HDAn.
 
 Gå till nätverket och klicka dig ur HDAn så att du kan se noden. 
 
+<img src="https://github.com/user-attachments/assets/ce3f76de-ad07-478f-8e40-edf740b379c9" align="left" width="400">
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
 ## **Koppla parametrar**
+
+<img src="https://github.com/user-attachments/assets/af97a16f-8d90-4abe-a233-63ce204101e6" align="right" width="500">
 
 Detta görs på samma sätt som vi gjorde under hscripts. Högerklicka på parent-parametern, “Speed” i vårt fall, och klicka “Copy Parameter”.
 
-Gå till child-parametern, högerklicka och klicka i “Paste Relative References”.
+Gå till child-parametern (Rotate Y i Transform i detta exempel), högerklicka och klicka i “Paste Relative References”.
 
 Nu styr alltså parametern du skapat parametern i HDAn.
 
@@ -72,14 +96,25 @@ I vårt fall med en turntable bör vi multiplicera speed med $T för att få geo
 
 ## **Spara HDAn**
 
+<img src="https://github.com/user-attachments/assets/8aaf0e19-9495-4509-8325-59c9b44dded7" align="right" width="300">
+
 När du känner dig klar eller vill testa din HDA kan du markera din asset gå upp till Assets och klicka i Save Asset och välja din HDA. Därefter gå tillbaka till Assets och klicka i Lock Asset.
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
 
 ## **Tänk på:**
 
-* När du kopplar parametrar för HDAs krävs det att pathen till parametern är relativ. Detta är en absolut path: "/obj/HDA/my\_cute\_lil\_asset1/speed"  
-  Det betyder att parametern kommer leta efter en kanal från exakt den här pathen oavsett var asseten befinner sig. En relativ path ser ut så här:   
+### Relativa paths
+* När du kopplar parametrar för HDAs krävs det att pathen till parametern är relativ. Detta är en absolut path: "/obj/geo1/my_cute_lil_asset1/speed"  
+  Så kan man int göra. Det betyder att parametern kommer leta efter kanalen på exakta platsen du angivit i pathen. Den antar alltså att på OBJ-nivå har du en geo-nod som heter "geo1" och där inne ligger din HDA som dn antar heter "my_cute_lil_asset1". Om dessa krav inte uppfylls så slutar HDA:n fungera. En relativ path ser istället ut så här:   
   "../speed"  
-  Vilket betyder att pathen ändras relativt till var asseten befinner sig och kommer alltid kunna hitta den.  
+  Istället för att leta efter en exakt plats så kollar den utifrån var parameten själv befinner sig, "." betyder att den kollar på sig själv, och ".." betyder att den kollar på noden ett steg upp i nätverket, allså på HDA:n Vilket betyder att pathen ändras relativt till var asseten befinner sig och kommer alltid kunna hitta den.  
     
 * 
 
@@ -92,6 +127,8 @@ Under “Edit Operator Type Properties” under “Basic” kan du ställa in an
 Ett bra exempel på nod som utnyttjar detta är Sweep som kräver en kurva i första inputen, och du har samtidigt möjlighet att stoppa in en profil för sweepen, men detta är valfritt.
 
 ### **Sätta Default värde**
+
+<img src="https://github.com/user-attachments/assets/21f0c825-6476-4521-b3e9-b19356c75a49" align="right" width="300">
 
 För att underlätta för artisten som ska använda ditt verktyg är det viktigt att du sätter bra default värden, så att artisten inte behöver spendera tid  till att gissa sig fram till en bra utgångspunkt.
 
