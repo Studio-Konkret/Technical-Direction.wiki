@@ -149,3 +149,16 @@ För att underlätta för artisten som ska använda ditt verktyg är det viktigt
 
 Under “Edit Operator Type Properties” under “Parameters” om du selectar en av dina parametrar och kollar till höger kan du gå till fönstret “Channels” där du kan ställa in Default värdet.
 
+&nbsp;
+
+&nbsp;
+
+## Resources
+
+https://www.sidefx.com/docs/houdini/assets/index.html
+
+https://tokeru.com/cgwiki/HoudiniHDA.html
+
+https://www.youtube.com/watch?v=ybk8XWBnO4o
+
+https://www.youtube.com/watch?v=0uCrncu6_cY
