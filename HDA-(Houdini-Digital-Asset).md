@@ -4,7 +4,7 @@ En HDA kan vara uppbyggd av ett gäng andra noder och är ett bra sätt att spar
 
 Ett exempel skulle kunna vara att du bygger en HDA som gör en turntable utav en valfri geometri du kopplar in, med iställningar för rotationens hastighet.
 
-## **Skapa hdan**
+## **Skapa HDA:n**
 
 <img src="https://github.com/user-attachments/assets/9e75069c-7616-46f1-aa99-a84aeb052d58" align="right" width="150">
 
@@ -82,6 +82,10 @@ Gå till nätverket och klicka dig ur HDAn så att du kan se noden.
 
 &nbsp;
 
+&nbsp;
+
+&nbsp;
+
 ## **Koppla parametrar**
 
 <img src="https://github.com/user-attachments/assets/af97a16f-8d90-4abe-a233-63ce204101e6" align="right" width="500">
@@ -94,7 +98,7 @@ Nu styr alltså parametern du skapat parametern i HDAn.
 
 I vårt fall med en turntable bör vi multiplicera speed med $T för att få geometrin att roterar över tid med en hastighet vi kan styra. 
 
-## **Spara HDAn**
+## **Spara HDA:n**
 
 <img src="https://github.com/user-attachments/assets/8aaf0e19-9495-4509-8325-59c9b44dded7" align="right" width="300">
 
@@ -111,10 +115,21 @@ När du känner dig klar eller vill testa din HDA kan du markera din asset gå u
 ## **Tänk på:**
 
 ### Relativa paths
-* När du kopplar parametrar för HDAs krävs det att pathen till parametern är relativ. Detta är en absolut path: "/obj/geo1/my_cute_lil_asset1/speed"  
-  Så kan man int göra. Det betyder att parametern kommer leta efter kanalen på exakta platsen du angivit i pathen. Den antar alltså att på OBJ-nivå har du en geo-nod som heter "geo1" och där inne ligger din HDA som dn antar heter "my_cute_lil_asset1". Om dessa krav inte uppfylls så slutar HDA:n fungera. En relativ path ser istället ut så här:   
-  "../speed"  
-  Istället för att leta efter en exakt plats så kollar den utifrån var parameten själv befinner sig, "." betyder att den kollar på sig själv, och ".." betyder att den kollar på noden ett steg upp i nätverket, allså på HDA:n Vilket betyder att pathen ändras relativt till var asseten befinner sig och kommer alltid kunna hitta den.  
+* När du kopplar parametrar för HDAs krävs det att pathen till parametern är relativ. Detta är en absolut path: 
+
+<img src="https://github.com/user-attachments/assets/23043bc9-fae6-4376-b0c6-f2705ca446a0" align="left" width="25">
+
+`"/obj/geo1/my_cute_lil_asset1/speed"`  
+
+Så kan man **inte** göra. Det betyder att parametern kommer leta efter kanalen på exakta platsen du angivit i pathen. Den antar alltså att på OBJ-nivå har du en geo-nod som heter "geo1" och där inne ligger din HDA som dn antar heter "my_cute_lil_asset1". Om dessa krav inte uppfylls så slutar HDA:n fungera. Inte speciellt versitilt.
+
+En relativ path ser istället ut så här:   
+
+<img src="https://github.com/user-attachments/assets/9a247707-6cb2-4893-bebf-3e4535235a6a" align="left" width="25">
+
+`"../speed"`  
+
+Istället för att leta efter en exakt plats så kollar den utifrån var parameten själv befinner sig, `"."` betyder att den kollar på sin egna nod, och `".."` betyder att den kollar på noden ett steg upp i nätverksträdet, allså på HDA:n Vilket betyder att pathen ändras relativt till var asseten befinner sig och kommer alltid kunna hitta den.  
     
 * 
 
