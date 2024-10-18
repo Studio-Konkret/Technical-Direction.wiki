@@ -10,11 +10,11 @@ Ett exempel skulle kunna vara att du bygger en HDA som gör en turntable utav en
 
 Du börjar med att lägga ner ett subnet, som kommer agera container för HDAn.
 
-<img src="https://github.com/user-attachments/assets/889bf0b6-d479-43cb-89db-d5d1f4444234" align="right" width="250">
-
 Högerklicka och klicka i “Create Digital Asset”.
 
 Du får upp en meny där du kan namnge din asset. 
+
+<img src="https://github.com/user-attachments/assets/889bf0b6-d479-43cb-89db-d5d1f4444234" align="right" width="350">
 
 Tryck Create.
 
@@ -22,11 +22,29 @@ Du får nu upp fönstret “Edit Operator Type Properties” där du skapar slid
 
 Dubbelklicka din HDA för att dyka in i den. 
 
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
 ## **Bygga funktionaliteten**
+
+<img src="https://github.com/user-attachments/assets/27925d71-47bc-44ad-97fc-577e2d923fd1" align="right" width="200">
 
 Mellan Inputen och Outputen, bygg funktionaliteten för HDAn. I vårt exempel kan vi bygga en turntable.
 
 Lägg ner en transform. Skriv in expressionen $T i Y Rotation för att få input geon att roteras runt y-axeln över tid.
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
 
 ## **Parameters**
 
