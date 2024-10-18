@@ -6,7 +6,11 @@ Ett exempel skulle kunna vara att du bygger en HDA som gör en turntable utav en
 
 ## **Skapa hdan**
 
+<img src="https://github.com/user-attachments/assets/9e75069c-7616-46f1-aa99-a84aeb052d58" align="right" width="150">
+
 Du börjar med att lägga ner ett subnet, som kommer agera container för HDAn.
+
+<img src="https://github.com/user-attachments/assets/889bf0b6-d479-43cb-89db-d5d1f4444234" align="right" width="250">
 
 Högerklicka och klicka i “Create Digital Asset”.
 
