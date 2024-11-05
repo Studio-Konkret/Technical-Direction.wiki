@@ -2,24 +2,38 @@ VEX är Houdini:s egna inbyggda scripting-språk. Löst baserat på C/C++. Stör
 
 ## Basics
 
+### Struktur
+VEX-kod brukar generellt bestås av:
+1. **Deklarationer**: Etablera variablar.
+2. **Fuktioner**: Inbyggda kommandos för att manipulera geomerin.
+3. **Statements**: Kod-logik, ofta i loopar eller conditionals.
+
+Exempel på en vanlig VEX-kod.
+
 ### Attribut
 Du kan läsa eller skriva till attribut genom att skriva f@attributets_namn. f@ innebär att vex förväntar sig att attributet är en float (se [datatyper](https://github.com/Studio-Konkret/Technical-Direction/wiki/Attribut#datatyper)).
 
 Exempel:
 
-//Skriver ut attributet Cd med värdet R:0.5 G:0.5 B:1.0
+_//Skriver ut attributet Cd med värdet R:0.5 G:0.5 B:1.0_
 
 `v@Cd = {0.5,0.5,1};` 
 
-### Intern variabel
-Variablar deklareras i koden, och till skillnad från attribut så är de enbart interna, skrivs alltså inte ut till geometrin som ett attribut. 
+### Lokal variabel
+Variablar deklareras i koden, och till skillnad från attribut så är de enbart lokala till koden, skrivs alltså inte ut till geometrin som ett attribut. 
 
 Exempel:
 
-//Deklarerar variabeln color med värdet R:0.5 G:0.5 B:1.0
+_//Deklarerar variabeln color med värdet R:0.5 G:0.5 B:1.0_
 
 `vector color = {0.5,0.5,1};`
 
-//Läser värdet från attributet `v@Cd` och skrivs till variabeln `color`
+_//Läser värdet från attributet `v@Cd` och skrivs till variabeln `color`_
 
 `vector color = v@Cd;`
+
+
+
+
+## Ordlista:
+* **Snippet**: Skriven kod. 
