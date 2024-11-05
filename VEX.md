@@ -3,7 +3,7 @@ VEX är Houdini:s egna inbyggda scripting-språk. Löst baserat på C/C++. Stör
 ## Basics
 
 ### Attribut
-Du kan läsa eller skriva till attribut genom att skriva f@attributets_namn. f@ innebär att vex förväntar sig att attributet är en float (se datatyper).
+Du kan läsa eller skriva till attribut genom att skriva f@attributets_namn. f@ innebär att vex förväntar sig att attributet är en float (se [datatyper](https://github.com/Studio-Konkret/Technical-Direction/wiki/Attribut#datatyper)).
 
 Exempel:
 
