@@ -1,10 +1,10 @@
-Float - scalär
+## Float - scalär
 
-Integer - heltal
+## Integer - heltal
 
-String - sträng
+## String - sträng
 
-Vector - vektor
+## Vector - vektor
 
 En vektor i Houdini är en samling av floats, vanligtvis 3st, vi skriver ut den på följande vis {float0, float1, float2}
 
