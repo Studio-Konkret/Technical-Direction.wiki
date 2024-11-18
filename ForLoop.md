@@ -13,7 +13,7 @@ Det finns två typer av gathermetoder:
 
 **Feedback** menas att när iterationen når slutet förs resultatet tillbaka till  
 början och processas igen.  
-	Användbart om 
+	Användbart om operationen ska vara rekursiv.
 
 **Merge** börjar varje iteration på nytt och mergar ihop resultaten istället.   
 	Anändbart om du ska skapa ett antal geometrier med variationer för varje iteration, ex. stenar med noise offset baserat på iterationen.
