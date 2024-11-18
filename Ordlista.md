@@ -16,7 +16,7 @@
 
 **DOPS**	Dynamic operators, en kontext för simuleringar
 	
-***Point**	Grundläggande byggsten för att bygga geometri, har en vector position
+**Point**	Grundläggande byggsten för att bygga geometri, har en vector position
 
 **Vertex**	Liknande en punkt men har ingen egen position utan referar bara till en given punkt. Flera vertesies kan referara till samma punkt men en vertex kan aldrig referara till mer än en punkt
 
