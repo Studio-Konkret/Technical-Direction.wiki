@@ -8,6 +8,8 @@ Användbart för att generera terränger. I och med att ytan består av en volym
 
 Heighfields är prestandamässigt lättare än motsvarande högupplös geometri.
 
+Houdini har en hel drös med noder som opererar över heightfields som är specifikt konfigurerade för att emulera verklighetstrogna terränger.
+
 Unreal Engine kan läsa in heighfields och använda dess lager till smart materials.
 
 ## Begränsningar
@@ -20,7 +22,7 @@ Lager är extra fält du kan lägga till och är heightfields motsvarighet till 
 
 ### Mask
 
-Mask är ett sekundärt lager och används för att styra styrkan på en nod som opererar över heightfieldet.
+Mask är ett lager som existerar sedan start och kan användas för att styra styrkan på en nod som opererar över heightfieldet.
 
 ## Heightfield noder
 
