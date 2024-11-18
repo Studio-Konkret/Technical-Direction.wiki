@@ -1,16 +1,16 @@
 SOP	Surface operator- En nod som existerar på objekt nivå, tex en transformation, extrude, bend eller liknande
 
-VOP	Vector operator . något som påverkar på en lägre nivå än en sop, och itterarar över samtliga punkter, vertesies, volumer eller primitives. Nodversionen av vex
+VOP	Vector operator . något som påverkar på en lägre nivå än en sop, och itererar över samtliga punkter, vertesies, volumer eller primitives. Nod versionen av vex
 
-VEX	Programspårket som används i Houdini för att påverka geometri, volumer, shading mm
+VEX	Programspråket som används i Houdini för att påverka geometri, volumer, shading mm
 
-CHOP	Channel operator - något som operarar på en kanal och läser in den temporalt, dvs den ser en kanals förändring över tid, liknande en ljudprogram
+CHOP	Channel operator - något som opererar på en kanal och läser in den temporalt, dvs den ser en kanals förändring över tid, liknande en ljudprogram
 
-COPS	Comosite operator - Houdinis compositing context där man arbetar med rasteriserade 2d objekt likt nuke
+COPS	Compositing operator - Houdinis compositing context där man arbetar med rasteriserade 2d objekt likt nuke
 
 SHOPS	Shading operators Houdinis system för att bygga shaders, har till viss del ersatts av MAT kontexten (och även LOPS) men används fortfarande för 3-parts renderare 
 
-LOPS	Ligting operators - Houdinins nya look dev context, fortarande i beta
+LOPS	Ligting operators - Houdinins nya look dev context
 
 TOPS	Task operator network - Houdinis pdg (procedrual dependecy graph) system, ett system för att automatisera arbetsflöden
 
