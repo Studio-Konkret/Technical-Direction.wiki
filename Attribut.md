@@ -14,6 +14,8 @@ Attribut är värden som sparas över punkter, primitiver, vertecies eller hela 
 
 De flesta attribut ni kommer använda är floats som endast består av ett värde, men vissa attribut som position och normal som beskriver en koordinat eller riktning behöver beskrivas med 3-värden, dvs. en vektor.
 
+Se mer om [[Datatyper]]
+
 ## Kända attribut
 
 Vissa attribut har Houdini redan kännedom om hur de ska användas. Till exempel värden som skrivs till `v@P` kommer påverka punkternas position, värden till @Cd kommer ändra geometrins färg. Kända attribut är följande:
