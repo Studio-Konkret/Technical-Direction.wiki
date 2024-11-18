@@ -12,7 +12,7 @@ Ett heightfield är en 2D-volym, primärt bestånde av fältet "height" som besk
 
 * Unreal Engine kan läsa in heightfields och använda dess lager till smart materials.
 
-* Unity kan också generera terrains från houdini:s heighfields.
+* Unity kan också generera terrains från houdini:s heightfields.
 
 ## Begränsningar
 
@@ -179,12 +179,13 @@ Mask är ett lager som existerar sedan start och kan användas för att styra st
 
 &nbsp;
 
-&nbsp;
-
-
 * **Mask Clear**
 
    * Raderar masken
+
+* **Layer**
+
+   * Kombinerar två heightfields.
 
 <img src="https://github.com/user-attachments/assets/6579825f-f729-44d7-b25d-c1eb69ab3baf" align="right" width="250">
 
