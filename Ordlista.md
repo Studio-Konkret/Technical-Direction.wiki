@@ -8,7 +8,7 @@
 
 **COPS**	Compositing operator - Houdinis compositing context där man arbetar med rasteriserade 2d objekt likt nuke
 
-**SHOPS**	Shading operators Houdinis system för att bygga shaders, har till viss del ersatts av MAT kontexten (och även LOPS) men används fortfarande för 3-parts renderare 
+**SHOPS**	Shading operators Houdinis system för att bygga shaders, har till viss del ersatts av MAT kontexten (och även LOPS) men används fortfarande för 3:e-parts renderare 
 
 **LOPS**	Ligting operators - Houdinins nya look dev context
 
