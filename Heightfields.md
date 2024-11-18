@@ -183,9 +183,13 @@ Mask är ett lager som existerar sedan start och kan användas för att styra st
 
    * Raderar masken
 
+&nbsp;
+
 * **Layer**
 
    * Kombinerar två heightfields.
+
+&nbsp;
 
 <img src="https://github.com/user-attachments/assets/6579825f-f729-44d7-b25d-c1eb69ab3baf" align="right" width="250">
 
@@ -205,7 +209,7 @@ Mask är ett lager som existerar sedan start och kan användas för att styra st
 
 * **Slump**
 
-   * Förflyttar ett lager för att efterlikna hur jord glider neråt över tid pga sluttning och gravitation och ackumuleras på botten.
+   * Påverkar height genom att förflytta ett lager för att efterlikna hur jord glider neråt över tid pga sluttning och gravitation och ackumuleras på botten.
 
 &nbsp;
 
@@ -236,13 +240,12 @@ Mask är ett lager som existerar sedan start och kan användas för att styra st
    * Scattrar ut punkter på terrängen baserat på mask.
    * Innehåller inställningar för instansiering som ex. pscale, rotation.
    * Ger dig möjlighet att  lägga till instans-geometri
-   * Obs. by default så behåller den både terrängen och instanserna efter operationen. Om du vill enbart behålla instanserna så måste du klicka av "Keep Incoming Terrain"
+   * Obs. by default så behåller den både terrängen och instanserna/scatter-punkterna efter operationen. Om du vill enbart behålla instanserna så måste du klicka av "Keep Incoming Terrain"
 
 &nbsp;
 
-&nbsp;
-
-&nbsp;
+* **Output**
+   * Exporterar Height och andra lager till texturer som du kan använda som displacement map och vidare texturering av terrängen.
 
 &nbsp;
 
@@ -251,3 +254,11 @@ Mask är ett lager som existerar sedan start och kan användas för att styra st
 * **Convert**
 
    * Konverterar HeightFieldet från 2D volym till polygonal geometri. UV genereras automatisk och alla lager skrivs ut som punkt-attribut.
+
+&nbsp;
+
+&nbsp;
+
+## Resources
+
+[SideFX Height Fields](https://www.sidefx.com/docs/houdini/model/heightfields.html)
