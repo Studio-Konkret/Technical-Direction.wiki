@@ -8,19 +8,19 @@ Användbart för att generera terränger. I och med att ytan består av en volym
 
 Heighfields är prestandamässigt lättare än motsvarande högupplös geometri.
 
-Unreal Engine kan läsa in heighfields och
+Unreal Engine kan läsa in heighfields och använda dess lager till smart materials.
 
 ## Begränsningar
 
 Terrängen kan enbart deformeras upp och ner. Du kan alltså t.ex. inte göra en tunnel med heightfields.
 
-## Mask
-
-Mask är ett sekundärt volymfält och används för att styra styrkan på en nod som opererar över heightfieldet.
-
 ## Layers
 
 Lager är extra fält du kan lägga till och är heightfields motsvarighet till [[attribut]]. Dessa lager kan användas för att ge olika delar av terrängen olika material. Noden "HeighField Erode" genererar lager automatisk för att urskilja vad den tror är vatten, jord, berggrund.
+
+### Mask
+
+Mask är ett sekundärt lager och används för att styra styrkan på en nod som opererar över heightfieldet.
 
 ## Heightfield noder
 
@@ -28,7 +28,7 @@ Lager är extra fält du kan lägga till och är heightfields motsvarighet till 
 
    * Startpunkten. Här genererar du ditt heightfield och bestämmer skala och upplösning.
 
-### Följande noder har prefixet HeighField-
+### Följande noder har prefixet HeighField
 
 * **Noise**
 
