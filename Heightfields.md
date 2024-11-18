@@ -14,7 +14,7 @@ Unreal Engine kan läsa in heighfields och använda dess lager till smart materi
 
 ## Begränsningar
 
-Terrängen kan enbart deformeras upp och ner. Du kan alltså t.ex. inte göra en tunnel med heightfields.
+Terrängen kan enbart deformeras upp och ner, och inga voxlar kan befinna sig ovanför andra voxlar. Du kan alltså t.ex. inte göra en tunnel med heightfields.
 
 ## Layers
 
