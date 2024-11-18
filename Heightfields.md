@@ -6,7 +6,7 @@ Ett heightfield är en 2D-volym, primärt bestånde av fältet "height" som besk
 
 Kraftfullt workflow för att generera terränger. I och med att ytan består av en volym så slipper man stretchingen som man ofta får om man har för kraftig displacement på polygoner (Notera att stretching fortfarande kan ske om sluttningen är för brant). Voxlarna justeras alltså dynamiskt efter topologin.
 
-Heighfields är prestandamässigt lättare än motsvarande högupplös geometri.
+Heighfields är prestandamässigt lättare än motsvarande högupplös polygonal geometri.
 
 Houdini har en hel drös med noder som opererar över heightfields som är specifikt konfigurerade för att emulera verklighetstrogna terränger.
 
