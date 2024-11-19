@@ -259,6 +259,10 @@ Mask är ett lager som existerar sedan start och kan användas för att styra st
 
 &nbsp;
 
+## Tips
+
+* Eftersom Height Fields är volymer så 
+
 ## Resources
 
 [SideFX Height Fields](https://www.sidefx.com/docs/houdini/model/heightfields.html)
