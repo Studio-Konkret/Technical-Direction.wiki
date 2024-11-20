@@ -33,3 +33,6 @@ Packade primitiver har fördelen att de tar upp mycket mindre minne, men med beg
 
 [Instancing Attributes](https://www.sidefx.com/docs/houdini/copy/instanceattrs.html)
 
+[[Attribut]]
+
+[Packed Primitives](https://www.sidefx.com/docs/houdini/model/packed.html)
