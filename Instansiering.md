@@ -20,6 +20,13 @@ Instansiering är när du har en given geometri som kopieras ut över punkter. D
    * Om du vill kopiera ut flera varianter av objekt (t.ex. träd, stenar och buskar) kan du ge dessa geometrier unika namnattribut. Instanspunkterna med matchande namnattribut kommer ta korresponderande objekt och kopiera den till punkten om du aktiverar "Piece Attribute" inställningen i Copy To Points.
      > Tips: Du kan randomisera namnattributet med en Attribute from Pieces (Första inputen är instanspunkterna och andra inputen är biblioteket med alla instansgeometrier).
 
+## Packade Instanser
+Om du har hundratusentals instanser och du känner att det börjar bli tungt kan det vara värt att aktivera "Pack and Instance". Detta gör att varje instans består av en referens till originalet, istället för att instanserna är självständiga geometrier.
+
+<img src="https://github.com/user-attachments/assets/b513e708-3616-4012-af58-2b9ea439260b" align="center" width="500">
+
+Packade primitiver har fördelen att de tar upp mycket mindre minne, men med begränsningen att du inte kan göra individuella edits på instansernas geometri efter copy to points.
+
 ## Resources:
 
 [Copying geometry to points](https://www.sidefx.com/docs/houdini/copy/copytopoints.html)
