@@ -2,7 +2,7 @@
 
 <img src="https://github.com/user-attachments/assets/beab66ce-e332-4633-911b-d8804969d7ec">
 
-Instansiering är när du har en given geometri som kopieras ut över punkter. Den vanligaste typen av instansiering i Houdini är när du använder Copy To Points. Instansiering ger dig möjlighet att ge variera resultatet vid varje kopia genom att applicera instansattribut på varje punkt som beskiver kopians storlek, orientation samt vilken geometri som hamnar på en given punkt. 
+Instansiering är när du har en given geometri som kopieras ut över punkter. Den vanligaste typen av instansiering i Houdini är när du använder [Copy To Points](https://www.sidefx.com/docs/houdini/nodes/sop/copytopoints.html). Instansiering ger dig möjlighet att ge variera resultatet vid varje kopia genom att applicera instansattribut på varje punkt som beskiver kopians storlek, orientation samt vilken geometri som hamnar på en given punkt. 
 
 ## Instansattribut
 * `f@pscale` - Uniform skala
