@@ -1,4 +1,6 @@
-Grupper är en samling av punkter, primitiver, vertecies eller edges (se [[elementtyper]]). Grupper används i de flesta SOP noder för att kunna bestämma vilka delar av geometrin som ska påverkas av en given operation, till exempel vilka edges som ska bevlas eller vilka primitiver som ska extrudas. Väldigt användbart för att proceduralisera en operation, eftersom Det finns flera noder som etablerar grupper, men den vanligaste är Group SOP. 
+Grupper är en samling av punkter, primitiver, vertecies eller edges (se [[elementtyper]]). Grupper används i de flesta SOP noder för att kunna bestämma vilka delar av geometrin som ska påverkas av en given operation, till exempel vilka edges som ska bevlas eller vilka primitiver som ska extrudas. Väldigt användbart för att proceduralisera en operation.
+
+Det finns flera noder som etablerar grupper, men den vanligaste är Group SOP. 
 
 ## SOP noder som opererar över grupper
 
