@@ -29,10 +29,10 @@ Packade primitiver har fördelen att de tar upp mycket mindre minne, men med beg
 
 ## Resources:
 
-[Copying geometry to points](https://www.sidefx.com/docs/houdini/copy/copytopoints.html)
+[SideFX - Copying geometry to points](https://www.sidefx.com/docs/houdini/copy/copytopoints.html)
 
-[Instancing Attributes](https://www.sidefx.com/docs/houdini/copy/instanceattrs.html)
+[SideFX - Instancing Attributes](https://www.sidefx.com/docs/houdini/copy/instanceattrs.html)
 
 [Wiki - Attribut](https://github.com/Studio-Konkret/Technical-Direction/wiki/Attribut)
 
-[Packed Primitives](https://www.sidefx.com/docs/houdini/model/packed.html)
+[SideFX - Packed Primitives](https://www.sidefx.com/docs/houdini/model/packed.html)
