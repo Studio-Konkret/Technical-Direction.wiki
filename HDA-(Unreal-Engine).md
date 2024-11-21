@@ -1,11 +1,3 @@
-&nbsp;
+Coming soon
 
-&nbsp;
-
-&nbsp;
-
-&nbsp;
-
-### Error: 404
-
-_Could not bother to write page_ `¯\_(ツ)_/¯`
+![jack_small](https://github.com/user-attachments/assets/9b898824-c9a6-4798-b5ba-7c00751f69d4)
