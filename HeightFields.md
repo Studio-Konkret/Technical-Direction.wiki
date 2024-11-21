@@ -18,6 +18,8 @@ Ett heightfield är en 2D-volym, primärt bestånde av fältet "height" som besk
 
 * Terrängen kan enbart deformeras upp och ner, och ingen yta kan befinna sig rakt ovanför en annan. Du kan alltså t.ex. inte göra en tunnel med heightfields, och inga överhängande klippor heller.
 
+* Av samma skäl får du mindre detaljrikedom ju brantare sluttningat heightfieldet har.
+
 ## Layers
 
 Lager är extra fält du kan lägga till och är heightfields motsvarighet till [[attribut]]. Dessa lager kan användas för att ge olika delar av terrängen olika material. Noden "HeightField Erode" genererar lager automatisk för att urskilja vad den tror är vatten, jord, berggrund.
@@ -36,7 +38,7 @@ Mask är ett lager som existerar sedan start och kan användas för att styra st
 
       * Det är rekomenderat att hålla sig så nära defaultvärdena som möjligt, eftersom defaultinställningar på alla HeightField noder är anpassade efter den skalan. Om du vill ändra skalan, gör det sist i så fall.
 
-### Följande noder har prefixet HeightField
+#### (Följande noder har prefixet HeightField)
 
 <img src="https://github.com/user-attachments/assets/fa722f17-bf48-4b87-8fbe-2131cfd93fd0" align="right" width="250">
 
@@ -261,7 +263,8 @@ Mask är ett lager som existerar sedan start och kan användas för att styra st
 
 ## Tips
 
-* Eftersom Height Fields är volymer så 
+* Eftersom Height Fields är volymer så kan du använda andra noder som opererar över volymer, t.ex. Volume Wrangle, Volume Analysis, COPs. 
+   > _(Gäller ej VDB noder)_
 
 ## Resources
 
