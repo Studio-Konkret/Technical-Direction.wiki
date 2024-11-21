@@ -1,8 +1,9 @@
 * **Point** - Grundläggande byggsten för att bygga geometri, har en vektor position.
 * **Vertex** - Liknande en punkt men har ingen egen position utan referar bara till en given punkt.
-Flera vertesies kan referara till samma punkt men en vertex kan aldrig referara till mer
+Flera vertesies kan referara till samma punkt men en vertex kan aldrig referera till mer
 än en punkt.
 * **Primitive** - En grundläggande form, kan vara en polygon, en volym etc. men också en form av fördefinierat objekt t.ex en sfär eller packad geometri.
+
 
 
 <img src="https://github.com/user-attachments/assets/71b805d0-912d-4e80-a135-a840971bea22" align="right" width="500">
