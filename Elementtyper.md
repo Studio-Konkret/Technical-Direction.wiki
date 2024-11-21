@@ -5,7 +5,6 @@ Flera vertesies kan referara till samma punkt men en vertex kan aldrig referera 
 * **Primitive** - En grundläggande form, kan vara en polygon, en volym etc. men också en form av fördefinierat objekt t.ex en sfär eller packad geometri.
 
 
-
 <img src="https://github.com/user-attachments/assets/71b805d0-912d-4e80-a135-a840971bea22" align="right" width="500">
 
 
