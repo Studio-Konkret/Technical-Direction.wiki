@@ -14,10 +14,10 @@
 * **Delete** – Som blast med lite fler alternativ
 * **Null** – En tom node för organisering och output
 * **PolyExtrude** – Extrude
-* **Polybevel** – Polybevel
-* **Drawcurve** – rita en kurva på ett plan eller geometri
+* **Polybevel** – Bevel
+* **Drawcurve** – Rita en kurva på ett plan eller geometri
 * **Resample** – Ändra antalet punkter längst en polyline
-* **Edit** – Enklare modellering
+* **Edit** – Selecta och flytta polygoner/punkter
 * **Sweep** – Göra om en polyline till geometri
 * **Convert** – konvertera en typ av geometri till en annan tex nurbs till polys
 * **Mountian** – Enklare displacment i normalernas riktning med noise
