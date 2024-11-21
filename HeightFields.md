@@ -16,7 +16,7 @@ Ett heightfield är en 2D-volym, primärt bestånde av fältet "height" som besk
 
 ## Begränsningar
 
-* Terrängen kan enbart deformeras upp och ner, och inga voxlar kan befinna sig rakt ovanför andra voxlar. Du kan alltså t.ex. inte göra en tunnel med heightfields, och inga överhängande klippor heller.
+* Terrängen kan enbart deformeras upp och ner, och ingen yta kan befinna sig rakt ovanför en annan. Du kan alltså t.ex. inte göra en tunnel med heightfields, och inga överhängande klippor heller.
 
 ## Layers
 
