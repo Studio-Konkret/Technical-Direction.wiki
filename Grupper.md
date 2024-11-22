@@ -4,10 +4,12 @@ Det finns flera noder som etablerar grupper, men den vanligaste är Group SOP.
 
 ## SOP noder som opererar över grupper
 
-* **Group** - Skapa en grupp från selection, normaler, bounding box, edge angles eller slumpvis. 
+* **[Group](https://www.sidefx.com/docs/houdini/nodes/sop/groupcreate.html)** - Skapa en grupp från selection, normaler, bounding box, edge angles eller slumpvis. 
 
-* **Group by Range** - Grupperar element baserat på omfång. Användbart om du vill gruppera punkt 0 till punkt 9 eller varannan punkt.
+* **[Group by Range](https://www.sidefx.com/docs/houdini/nodes/sop/grouprange.html)** - Grupperar element baserat på omfång. Användbart om du vill gruppera punkt 0 till punkt 9 eller varannan punkt.
 
-* **Group Transfer** - Överför gruppen från de närmaste punkterna i input 2 till punkterna i input 1.
+* **[Group Transfer](https://www.sidefx.com/docs/houdini/nodes/sop/grouptransfer.html)** - Överför gruppen från de närmaste punkterna i input 2 till punkterna i input 1.
 
-* **Group Promote** - Konverterar en typ av grupp till en annan. T.ex. Point Group till Primitive Group.
+* **[Group Promote](https://www.sidefx.com/docs/houdini/nodes/sop/grouppromote.html)** - Konverterar en typ av grupp till en annan. T.ex. Point Group till Primitive Group.
+
+* **[Group Expand](https://www.sidefx.com/docs/houdini/nodes/sop/groupexpand.html)** - Expanderar gruppen till närliggande element.
