@@ -1,0 +1,83 @@
+## Vad är en volym?
+
+<img src="https://github.com/user-attachments/assets/aa33d197-6e82-424e-859a-f6c5a704ae61" align="right" width="100">
+
+En volym är ett fält uppbyggt av voxlar, som är ungefär som tre-dimensionella pixlar, där varje voxel innehåller ett värde. 
+
+&nbsp;
+
+&nbsp;
+
+## Volymklasser
+
+<img src="https://github.com/user-attachments/assets/22d21340-1598-4936-82a7-e1c40f0f6cf3" align="right" width="350">
+
+Houdini har primärt två olika typer av volymer, Fog och SDF.
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+<img src="https://github.com/user-attachments/assets/d9483494-db42-4095-9d24-0d371baf5732" align="right" width="350">
+
+### Fog
+
+Fog-volymer är ni nog mest bekanta med. Volymen representeras som om den vore en rök och varje voxels värde representerar densiteten över volymen. Man kan också se det som att varje voxel har en opacitet, ju högre densitet, desto tjockare och opakare blir volymen.
+
+Fog volymer används för att skapa moln, vid pyro-simulering, environment fog etc. 
+
+### SDF
+
+<img src="https://github.com/user-attachments/assets/04219d19-e432-420c-bb89-ecef5f4624d6" align="right" width="250">
+
+SDF, eller Signed Distance Field är också uppbyggd av voxlar, men istället för att dess värden representerar volymens opacitet så representerar de istället avståndet från ytan. 
+
+Voxlar med negativa värden betyder att de befinner sig innanför ytan, positiva betyder att de ligger utanför, och voxlar med värde 0 är där ytan befinner sig. Värdet är också distansen till ytan i world-space units.
+
+Du kan addera eller subtrahera SDF-värdet för att offsetta ytan. Så med noises som opererar över värdet kan du applicera intressanta displacements med topologi som ändras dynamiskt. 
+
+&nbsp;
+
+&nbsp;
+
+<img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWxzZ2RjeWp6aWhldzZnazBtbHZvMjR1ZnJ4NmU1Y3o3MjUybHkwYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VgiT13NnAQtJY009UI/giphy.gif" align="right" width="200">
+
+&nbsp;
+
+&nbsp;
+
+Din SDF kan du rasterisera tillbaka till polygoner med hjälp av Convert VDB (Convert om det är en Grid volym).
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+## VDB vs Native Volume
+
+Houdini erbjuder två olika frameworks för volymoperationer, VDB och Native volymer.
+
+### Houdini Native Volumes (Grid Volumes)
+
+En native volym består av en bounding box, uppdelad i voxlar, där varje voxel innehåller värden. 
+
+Native volymer kan vara tvådimensionella, alltså ett platt plan. Dessa går att läsas in i compositing som om volymen vore en bild .
+
+### VDB
+
+Byggd på OpenVDB ramverket och är ett mer optimerat sätt att representera över volymer eftersom enskilda voxlar kan vara aktiva eller inaktiva. De inaktiva voxlarna tar inte upp någon minnesplats (i Native Volymer är alla voxlar innanför bounding boxen aktiva).
+
+&nbsp;
+
+<img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTF3cDV6eGhoMDY1bzdxOWdwZThhOGc4a2psZGFkanVhZm45OGMyNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4Ay627CJYDP42611He/giphy.gif" align="right" width="500">
+
+#### Aktiva voxlar
+
+I videon till höger kan ni se en sfär rasteriserad till en VDB SDF volym. De boxar ni ser är en representation av voxlarna (extreriöra voxlar är röda och interiöra är vita). Detta förklarar varför volymen ibland kan bli ihålig om du t.ex. har ett för starkt noise som displacar sdf:en, eftersom det inte längre finns aktiva voxlar att tillsätta ett värde så långt utanför originalgeon.
+
+## Resources
