@@ -193,6 +193,14 @@ Mask är ett lager som existerar sedan start och kan användas för att styra st
 
 &nbsp;
 
+* **Layer Copy**
+
+   * Ungefär som attribute rename. Du väljer ett lager, t.ex. "mask" och flyttar över den till ett nytt lager. 
+
+   * Bra att använda när du genererar masker med t.ex. "HeightField Mask by Feature" och vill flytta över dem till enskilda lager som senare ska användas i instansing och/eller texturering
+
+&nbsp;
+
 <img src="https://github.com/user-attachments/assets/6579825f-f729-44d7-b25d-c1eb69ab3baf" align="right" width="250">
 
 * **Erode**
