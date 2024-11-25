@@ -4,8 +4,8 @@ VEX är Houdini:s egna inbyggda scripting-språk. Löst baserat på C/C++. Stör
 
 ### Struktur
 VEX-kod brukar generellt bestås av:
-1. **Deklarationer**: Etablera variablar.
-2. **Fuktioner**: Inbyggda kommandos för att manipulera geomerin.
+1. **Deklarationer**: Etablera variabler.
+2. **Funktioner**: Inbyggda kommandos för att manipulera geometin.
 3. **Statements**: Kod-logik, ofta i loopar eller conditionals.
 
 En kodrad avslutas med `;`.
@@ -26,7 +26,7 @@ Exempel:
 `v@Cd = {0.5,0.5,1};` _//Skriver ut attributet Cd med värdet R:0.5 G:0.5 B:1.0_
 
 ### Lokal variabel
-Variablar deklareras i koden, och till skillnad från attribut så är de enbart lokala till koden, skrivs alltså inte ut till geometrin som ett attribut. 
+Variabler deklareras i koden, och till skillnad från attribut så är de enbart lokala till koden, skrivs alltså inte ut till geometrin som ett attribut. 
 
 Exempel:
 
