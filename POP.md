@@ -7,6 +7,8 @@ POP är Houdini:s inbyggda partikelsimuleringssystem och kör inom DOP-kontexten
 * Source - Hämtar in/Skapar geometrin som ska simuleras
 * Microsolvers - Extra effekter som påverkar simuleringsobjektets betéende.
 
+I SOPs kan du lägga ner ett POP Network, som ger dig ett DOP-nätverk med POP-systemet färdigt uppbyggt åt dig.
+
 ## Microsolvers:
 
 Dessa är de mer vanligt använda microsolvers
