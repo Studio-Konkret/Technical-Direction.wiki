@@ -52,7 +52,13 @@ Du kan addera eller subtrahera SDF-värdet för att offsetta ytan. Så med noise
 
 Din SDF kan du rasterisera tillbaka till polygoner med hjälp av Convert VDB (Convert om det är en Grid volym).
 
+På bilden till höger kan du även se möjligheterna med sdf-modelering jämfört med polygonal geometri, i huvudsak det faktum att topologin ändras dynamiskt. Noises kan generera hål och strukturer som inte är polygonalt kopplade till varandra.
+
 &nbsp;
+
+<img src="https://github.com/user-attachments/assets/6171fcb1-6e93-4ef5-8551-b82a04af14ba" align="right" width="200">
+
+SDF:ens värde kan även samplas av annan geometri för att få varje given punkts avstånd från sdf:ens yta. Detta värde är avståndet i worldspace och används bl.a. för collision detection, fluid simulation och du kan dra in värdet till en sinus för att få ripples.
 
 &nbsp;
 
@@ -70,7 +76,7 @@ Native volymer kan vara tvådimensionella, alltså ett platt plan. Dessa går at
 
 ### VDB
 
-Byggd på OpenVDB ramverket och är ett mer optimerat sätt att representera över volymer eftersom enskilda voxlar kan vara aktiva eller inaktiva. De inaktiva voxlarna tar inte upp någon minnesplats (i Native Volymer är alla voxlar innanför bounding boxen aktiva).
+Byggd på OpenVDB ramverket och är ett mer optimerat sätt att representera över volymer eftersom enskilda voxlar kan vara aktiva eller inaktiva. De inaktiva voxlarna tar inte upp någon minnesplats (till skillnad från Native Volymer där alla voxlar innanför bounding boxen är aktiva).
 
 &nbsp;
 
@@ -78,6 +84,19 @@ Byggd på OpenVDB ramverket och är ett mer optimerat sätt att representera öv
 
 #### Aktiva voxlar
 
-I videon till höger kan ni se en sfär rasteriserad till en VDB SDF volym. De boxar ni ser är en representation av voxlarna (extreriöra voxlar är röda och interiöra är vita). Detta förklarar varför volymen ibland kan bli ihålig om du t.ex. har ett för starkt noise som displacar sdf:en, eftersom det inte längre finns aktiva voxlar att tillsätta ett värde så långt utanför originalgeon.
+I videon till höger kan ni se en sfär rasteriserad till en VDB SDF volym. De boxar ni ser är en representation av de aktiva voxlarna (extreriöra voxlar är röda och interiöra är vita). 
+
+&nbsp;
+
+&nbsp;
+
+<img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExZXVlbHlzNjlhaDgwcWF2eHRxc3JscXB5NG10NTJjaHJ6M3p2dXRwbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VFAYubciCPkKP04PL7/giphy.gif" align="right" width="500">
+
+&nbsp;
+
+Detta förklarar varför volymen ibland kan bli ihålig om du t.ex. har ett för starkt noise som displacar sdf:en, eftersom det inte längre finns aktiva voxlar att tillsätta ett värde så långt utanför originalgeon.
+
+&nbsp;
 
 ## Resources
+[**SideFX - Volumes**](https://www.sidefx.com/docs/houdini/model/volumes.html)
