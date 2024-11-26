@@ -75,7 +75,7 @@ POP-systemet har ett antal redan deklarerade attribut du kan läsa eller skriva 
 * f@age  
   * partikelns ålder i sekund  
 * f@nage  
-  * normalized age. Är alltså partikelns ålder remappat mellan 0.0 till 1.0. Attributet går inte att skriva till, utan är bara en representation av om du tar agelife  
+  * normalized age. Är alltså partikelns ålder remappat mellan 0.0 till 1.0. Attributet går inte att skriva till, utan är bara en representation av om du tar age/life  
 * v@v  
   * velocity  
   * den initiala velociteten om attributet existerar på source-partiklarna  
@@ -84,7 +84,7 @@ POP-systemet har ett antal redan deklarerade attribut du kan läsa eller skriva 
   * den initiala spinnen om attributet existerar på source-partiklarna  
 * p@orient  
   * orientationen  
-  * den initiala orientationen om attributet existerar på source\_partiklarna  
+  * den initiala orientationen om attributet existerar på source-partiklarna  
 * i@id  
   * partikelns index.   
   * ersätter i@ptnum och är användbart om du vill randomisera per partikel. I ett partikelsystem där punkter föds och dör hela tiden, dvs inte är constant pointcount, kan du inte använda dig av i@ptnum då partikelns punktnummer ändras konstant och ger därför ett inkonsekvent resultat. i@id är däremot konsekvent genom partikelns livslängd och är därför ett bättre alternativ för seed.
