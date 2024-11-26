@@ -2,7 +2,7 @@
 
 <img src="https://github.com/user-attachments/assets/aa33d197-6e82-424e-859a-f6c5a704ae61" align="right" width="100">
 
-En volym är ett fält uppbyggt av voxlar, som är ungefär som tre-dimensionella pixlar, där varje voxel innehåller ett värde. 
+En volym är ett fält uppbyggt av [voxlar](https://en.wikipedia.org/wiki/Voxel), som är ungefär som tre-dimensionella pixlar, där varje voxel innehåller ett värde.
 
 &nbsp;
 
@@ -68,7 +68,7 @@ SDF:ens värde kan även samplas av annan geometri för att få varje given punk
 
 ## VDB vs Houdini Standard Volume
 
-Houdini erbjuder två olika frameworks för volymoperationer, VDB och Houdini Standard volymer.
+Houdini erbjuder två olika frameworks för volymoperationer, VDB och Houdini Standard volymer. Dessa olika framworks har sina egna noder kompatibla med respektive typ. De urskiljer sig med prefixet/suffixet respektive "VDB" eller "Volume". Du kan se i [Info-fönstret](https://github.com/Studio-Konkret/Technical-Direction/wiki/UI-&-Noder#info) om ett objekt består av en VDB- eller Grid-volym.
 
 ### Houdini Standard Volumes (Grid Volumes)
 
