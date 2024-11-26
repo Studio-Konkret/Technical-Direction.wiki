@@ -34,6 +34,8 @@ Fog volymer används för att skapa moln, vid pyro-simulering, environment fog e
 
 <img src="https://github.com/user-attachments/assets/04219d19-e432-420c-bb89-ecef5f4624d6" align="right" width="250">
 
+<img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExZGw4azR2N283aWdjNXB3ajl5OTNkajFpbHpkOWEyNXMzcW9tb2g0MCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/HtBniDRf6bTYBFeMKU/giphy.gif" align="right" width="300">
+
 SDF, eller Signed Distance Field är också uppbyggd av voxlar, men istället för att dess värden representerar volymens opacitet så representerar de istället avståndet från ytan. 
 
 Voxlar med negativa värden betyder att de befinner sig innanför ytan, positiva betyder att de ligger utanför, och voxlar med värde 0 är där ytan befinner sig. Värdet är också distansen till ytan i world-space units.
@@ -64,19 +66,19 @@ SDF:ens värde kan även samplas av annan geometri för att få varje given punk
 
 &nbsp;
 
-## VDB vs Native Volume
+## VDB vs Houdini Standard Volume
 
-Houdini erbjuder två olika frameworks för volymoperationer, VDB och Native volymer.
+Houdini erbjuder två olika frameworks för volymoperationer, VDB och Houdini Standard volymer.
 
-### Houdini Native Volumes (Grid Volumes)
+### Houdini Standard Volumes (Grid Volumes)
 
-En native volym består av en bounding box, uppdelad i voxlar, där varje voxel innehåller värden. 
+En standard volym består av en bounding box, uppdelad i voxlar, där varje voxel innehåller värden. 
 
 Native volymer kan vara tvådimensionella, alltså ett platt plan. Dessa går att läsas in i compositing som om volymen vore en bild .
 
 ### VDB
 
-Byggd på OpenVDB ramverket och är ett mer optimerat sätt att representera över volymer eftersom enskilda voxlar kan vara aktiva eller inaktiva. De inaktiva voxlarna tar inte upp någon minnesplats (till skillnad från Native Volymer där alla voxlar innanför bounding boxen är aktiva).
+Byggd på OpenVDB ramverket och är ett mer optimerat sätt att representera över volymer eftersom enskilda voxlar kan vara aktiva eller inaktiva. De inaktiva voxlarna tar inte upp någon minnesplats (till skillnad från Standard Volymer där alla voxlar innanför bounding boxen är aktiva).
 
 &nbsp;
 
