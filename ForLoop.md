@@ -20,6 +20,7 @@ början och processas igen.
 
 <img src="https://github.com/user-attachments/assets/7170dbe8-cbb8-4b1a-8aed-6fb13f28af6c" align="center" width="750">
 
+> *För att förtydliga: "Process" är i det här fallet ett samlingsnamn för de SOP-noder inom loop-blocket som opererar över din input vid varje iteration.*
 
 ## ForEach
 
