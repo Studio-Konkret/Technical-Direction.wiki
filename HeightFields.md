@@ -271,7 +271,7 @@ Mask är ett lager som existerar sedan start och kan användas för att styra st
 
 ## Tips
 
-* Eftersom Height Fields är volymer så kan du använda andra noder som opererar över volymer, t.ex. Volume Wrangle, Volume Analysis, COPs. 
+* Eftersom Height Fields är volymer så kan du använda andra noder som opererar över [Standard volymer](https://github.com/Studio-Konkret/Technical-Direction/wiki/Volymer#houdini-standard-volumes-grid-volumes), t.ex. Volume Wrangle, Volume Analysis, COPs. 
    > _(Gäller ej VDB noder)_
 
 ## Resources
