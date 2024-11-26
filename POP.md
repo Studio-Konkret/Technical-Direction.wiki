@@ -1,3 +1,12 @@
+# POP (Partikelsimulering)
+
+<img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3dpN3B0Z2xzeXZuNTNoNXZqdWg2MmF4MWViYTAzNHpud2U5ZjA2NCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/vKowvNkkITZk3PymMJ/giphy.gif">
+
+POP är Houdini:s inbyggda partikelsimuleringssystem och kör inom DOP-kontexten. Varje simuleringssystem består i sin grund av en solver som fungerar som hjärnan för simuleringen. Solvern behöver i huvudsak ha tre saker:
+* Object - Innehållande all fysisk data som ska appliceras på det som simuleras.
+* Source - Hämtar in/Skapar geometrin som ska simuleras
+* Microsolvers - Extra effekter som påverkar simuleringsobjektets betéende.
+
 ## Microsolvers:
 
 Dessa är de mer vanligt använda microsolvers
@@ -44,6 +53,7 @@ Dessa är de mer vanligt använda microsolvers
   * Genererar nya partiklar från redan existerande partiklar.  
   * Var försiktig med denna eftersom den har risk att exponentiellt öka antalet partiklar och krasha programmet om du inte ställer in särsklida omständigheter för replikeringen samt antalet
 
+### Hur du pluggar in
 Microsolvers pluggar du in på två sätt, antingen mergar du ihop dem, då utvärderas de från vänster till höger av inkopplingsordningen i en merge, eller så kopplar du dem efter varandra, och då utvärderas dem från upp till ner. Det är bara en smaksak hur du vill lägga upp det.
 
 ![order_01](https://github.com/user-attachments/assets/2055b77c-dc0f-4a4d-95f9-0c7469d1edbd)
