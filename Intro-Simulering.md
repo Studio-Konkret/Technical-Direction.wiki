@@ -2,6 +2,14 @@
 
 Hjärnan i ett simuleringssystem kallas för en solver. Det som kännetecknar en solver är att den kan ta data från den tidigare framen för att påverka beteendet över tid. Man kan jämföra en solver med en ForLoop with Feedback, där iterationen är framenumret. I ett partikelsystem tar solvern partikelns position från förra framen och adderar med velociteten för att förflytta partikeln över tid. 
 
+Majoriteten av simuleringar som sker i Houdini, sker inom DOP-kontexten.
+
+I DOP kontexten behöver solvern ha i huvudsak tre saker:
+* Object - Innehållande all fysisk data som ska appliceras på det som simuleras.
+* Source - Hämtar in/Skapar geometrin som ska simuleras
+* Microsolvers - Extra effekter som påverkar simuleringsobjektets betéende.
+
+
 ## Substeps
 
 Varje solver ger en möjlighet att bestämma antalet substeps. En substep betyder hur många uträkningar som sker per frame. Man kan öka antalet substeps för att öka precitionen för solvern. Om man exempelvis har en väldigt snabb partikel som ska kollidera med ett objekt kan det finnas risk för att solvern inte hinner märka att partikeln har passerat igenom objektet, och med fler substeps ger man solvern fler kollision-detection-möjligheter.
@@ -9,7 +17,7 @@ Varje solver ger en möjlighet att bestämma antalet substeps. En substep betyde
 ## SOP Solvern
 
 <img src="https://github.com/user-attachments/assets/0490bfef-19c3-4953-b1b6-a7942dd06dd2" align="right" width="400">
-På SOP-nivå har du möjlighet att bygga ditt egna simuleringssystem med noden “Solver”. Du dubbelklickar för att hoppa in i noden. Noden “Prev_Frame” innehåller all data från framen innan och Input_x hämtar in det vi stoppar in i Solverns inputs. Tänk på att om du enbart använder dig av Prev_Frame kommer solvern inte ta hänsyn till första inputens ändringar över tid, utan kommer bara använda sig av första framen. Och vice versa kommer solvern inte ta hänsyn till den tidigare framen och kommer bara ge exakt samma resultat varje frame. Detta innebär att du måste injicera data från inputen för att påverka flödet.
+På SOP-nivå har du möjlighet att bygga ditt egna simuleringssystem med noden “Solver”. Du dubbelklickar för att hoppa in i noden. Noden “Prev_Frame” innehåller all data från framen innan och Input_x hämtar in det vi stoppar in i Solverns inputs. Tänk på att om du enbart använder dig av Prev_Frame kommer solvern inte ta hänsyn till första inputens ändringar över tid, utan kommer bara använda sig av första framen. Och vice versa kommer solvern inte ta hänsyn till den tidigare framen och kommer bara ge exakt samma resultat varje frame. Detta innebär att du måste injicera data från inputen för att påverka flödet. SOP Solvern är annorlunda layoutad jämfört med DOP, eftersom den måste följa SOP-kontextens linjära flöde. 
 
 ## DOP Collision
 
