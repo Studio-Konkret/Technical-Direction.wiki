@@ -36,3 +36,7 @@ Collision Geo:
 &nbsp;
 
 **Volume** tar in en surface-volym (SDF) och är generellt mest relevant för volymbaserade simuleringssystem som t.ex pyro och flip, men den fungerar även för de andra systemen. Här spelar convexitet ingen roll. 
+
+## Resources
+- [**SideFX - Solver SOP**](https://www.sidefx.com/docs/houdini/nodes/sop/solver.html)
+- [**SideFX - Dynamics**](https://www.sidefx.com/docs/houdini/dyno/index.html)
