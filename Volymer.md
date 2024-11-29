@@ -26,7 +26,7 @@ Houdini har primärt två olika typer av volymer, Fog och SDF.
 
 ### Fog
 
-Fog-volymer är ni nog mest bekanta med. Volymen representeras som om den vore en rök och varje voxels värde representerar densiteten över volymen. Man kan också se det som att varje voxel har en opacitet, ju högre densitet, desto tjockare och opakare blir volymen.
+Fog-volymer är ni nog mest bekanta med. Volymen representeras som om den vore en rök och varje voxels värde representerar volymens densitet. Man kan också se det som att varje voxel har en opacitet, ju högre densitet, desto tjockare och opakare blir volymen.
 
 Fog volymer används för att skapa moln, vid pyro-simulering, environment fog etc. 
 
