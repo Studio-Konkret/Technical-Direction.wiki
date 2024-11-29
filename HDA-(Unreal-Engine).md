@@ -31,4 +31,13 @@ I Unreal kan du öppna Content Browsern, högerklicka och längst upp ska du try
 
 I Outlinern kan du hitta din asset och selecta den för att få upp alla inställningar.
 
-Om du ser en grön text som säger "Houdini Engine Session READY" har du lyckats. Om den säger något annat kan det bero på något fel med licensen.
+Om du ser en grön text som säger "Houdini Engine Session READY" har du lyckats. Om den säger något annat kan det bero på något fel med licensen eller själva installationen.
+
+## Använda HDA:n
+
+### Parameters
+I Detail-panelen kan du scrolla new till Houdini Parameters. Här ligger alla parametrar du har promotat. Du kan justera parametrarnas värde och se att din HDA cookas enligt dina inställningar.
+
+### Custom Inputs
+Om du har en HDA som förväntar sig en kurva eller annan geometri
+Under Houdini Inputs kan du
