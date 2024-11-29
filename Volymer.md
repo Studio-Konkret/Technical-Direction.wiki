@@ -74,7 +74,7 @@ Houdini erbjuder två olika frameworks för volymoperationer, VDB och Houdini St
 
 En standard volym består av en bounding box, uppdelad i voxlar, där varje voxel innehåller värden. 
 
-Native volymer kan vara tvådimensionella, alltså ett platt plan. Dessa går att läsas in i compositing som om volymen vore en bild .
+Native volymer kan vara tvådimensionella, alltså ett platt plan. Ett [heightfield](https://github.com/Studio-Konkret/Technical-Direction/wiki/HeightFields) är en 2D-volym. Dessa går även att läsas in i compositing som om volymen vore en bild.
 
 ### VDB
 
