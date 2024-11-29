@@ -1,4 +1,3 @@
-Welcome to the Technical-Direction wiki!
+Hej och varmt välkomna till Technical Direction Wiki!
 
-Here you will find documentation for every Houdini class :DDD
-
+Här kan ni hitta mer info om de områden vi går igenom under kursens gång.
