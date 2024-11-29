@@ -28,6 +28,6 @@ Bilderna till höger visar de element som bygger upp en polygonal geometri. En v
 * **Polygon** - Ett plan i 3d-space, bestående av referenser till flera vertecies, minst två.
 * **Polyline** - En Polygon med bara två vertecies. Ett streck/kurva.
 * **Packed Prims** - En geometri som fördefinierats och sparats och används som [instans](https://www.sidefx.com/docs/houdini/model/packed.html).
-* **Volume**
+* [**Volume**](https://github.com/Studio-Konkret/Technical-Direction/wiki/Volymer)
    * **Fog** - Ett rasteriserat fält som beskriver en densitet (t.ex. ett moln)
    * **SDF** - Ett rasteriserat fält som beskriver en yta där 0 är ytan, negativt är utsidan och positivt är insidan.
