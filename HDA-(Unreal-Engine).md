@@ -1,8 +1,3 @@
-### Coming Christmas 2002!
-
-![jack_small](https://github.com/user-attachments/assets/9b898824-c9a6-4798-b5ba-7c00751f69d4)
-
-
 Houdini och Unreal har samarbetat fram ett workflow för att du ska kunna utnyttja styrkorna hos bägge programmen.
 
 Säg att din kollega är en layout artist och ska populera en Unreal miljö med byggnader. Hen kan säkert hitta flera plugins på Unreal Marketplace som gör just detta, men kanske ingen matchar er stil och era behov helt och hållet. Du som Technical Artist kan då bygga en procedurell HDA som uppnår det resultat som önskas, med lättanvända parametrar som layout artisten kan installera som ett verktyg i Unreal. 
