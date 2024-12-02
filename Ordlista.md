@@ -15,9 +15,6 @@
 **TOPS**	Task operator network - Houdinis pdg (procedrual dependecy graph) system, ett system för att automatisera arbetsflöden
 
 **DOPS**	Dynamic operators, en kontext för simuleringar
-
-**VEX**         Vector EXpressions. Houdini:s egna programeringsspråk och används för en mängd olika kodbaserade operationer. Används främst i Wrangle 
-                som är den nod du använder för att skriva och använda VEX-kod
 	
 **Point**	Grundläggande byggsten för att bygga geometri, har en vector position
 
