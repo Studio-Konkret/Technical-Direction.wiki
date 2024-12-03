@@ -43,7 +43,14 @@ Dessa värden kan du nästan alltid komma åt i VEX:
 - `i@primnum`  -   Primitivnumret
 - `i@numprim`  -   Totala antalet primitiver
 
-## Grundläggande Funktioner
+## Funktioner
+En funktion i VEX är en sammansättning av kod till ett slags kommando och används för att utföra specifika uppgifter i din kod. VEX-funktioner brukar förvänta sig ett eller flera argument, dvs. den information som funktionen kräver för att utföra uträkningen. 
+
+Funktioner brukar skrivas:
+
+`funktion(argument)`
+
+### Grundläggande Funktioner
 Dessa är några av de vanligast använda funktionerna:
 - `fit(value,old_min,old_max,new_min,new_max)` - remappar om värdet från en range till en annan.
      > Exempel: För att mappa om ett värde som går mellan -5 och 20 till att det går från 0 till 1 skriver du `fit(value,-5,20,0,1)`
@@ -52,6 +59,29 @@ Dessa är några av de vanligast använda funktionerna:
 - `length(vector)` - Mäter ut längden av en vektor (aka. vektormagnituden). 
      > Exempel: `length(v@v)` räknar ut hastigheten utifrån velocitets-vektorn
 - `distance(vector_a,vector_b)` - Mäter avståndet mellan två vektorer.
+
+Du kan se mer om hur varje funktion fungerar och vilka argument de förväntar sig genom att googla så bör du kunna hitta dokumentation från SideFX själva. Om du inte orkar ta upp google kan du lägga muspekaren på funktionen du skrivit in i din wrangle och klicka F1 (**OBS.** spara innan! I enstaka fall kan detta få Houdini att krasha)
+
+### Channels
+Om du vill kunna styra ett värde i din kod med en parameter kan du skapa en kanal direkt i koden. Funktionen för att generera kanalen ser lite olika ut beroende på vilken datatyp den ska vara. Kanalerna kräver alltid att du specificerar ett namn för varje parameter, så att du lätt vet vilken som är vilken. Här kommer en lista med kanaler du kan generera:
+
+- `chf("namn")` - Float
+- `chv("namn")` - Vektor
+- `chi("namn")` - Integer
+- `chs("namn")` - Sträng
+- `chramp("namn",float)` - En float ramp baserat på en float
+   - Float argumentet kan till exempel vara `f@curveu` för att mappa ett värde längst med en kurva.
+
+### Geometry Input
+
+Vissa funktioner kräver att du specificerar vilken geometri som ska användas i uträkningen för den specifika funktionen. Om du vill köra över en geometri som är inkopplad i din Wrangle kan du skriva in vilken input du vill använda
+
+- 0 = Input 1
+- 1 = Input 2
+- 2 = Input 3
+- 3 = Input 4
+
+
 
 ## Ordlista:
 * **Snippet**: Skriven kod. Ofta en eller flera rader som utför ett specifikt syfte.
