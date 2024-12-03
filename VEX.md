@@ -34,5 +34,24 @@ Exempel:
 
 `vector color = v@Cd;` _//Läser värdet från attributet `v@Cd` och skrivs till variabeln `color`_
 
+## Inbyggda Attribut/Variabler
+Dessa värden kan du nästan alltid komma åt i VEX:
+- `i@ptnum`  -   Punktnumret
+- `i@numpt`  -   Totala antalet punkter
+- `f@Time`   -   Nuvarande tiden i sekunder
+- `f@Frame`  -   Nuvarande frame-numret
+- `i@primnum`  -   Primitivnumret
+- `i@numprim`  -   Totala antalet primitiver
+
+## Grundläggande Funktioner
+Dessa är några av de vanligast använda funktionerna:
+- `fit(value,old_min,old_max,new_min,new_max)` - remappar om värdet från en range till en annan.
+     > Exempel: För att mappa om ett värde som går mellan -5 och 20 till att det går från 0 till 1 skriver du `fit(value,-5,20,0,1)`
+- `rand(seed)` - genererar ett random värde mellan 0-1 baserat på seed-värdet du stoppar in. Vanligtvis använder du `i@ptnum` som seed, vilket ger varje punkt ett unikt randomiserat värde.
+- `sin()`,`cos()` - Trigonomiska funktioner. Gör om ett ökande värde till ett oscillerande värde. Används oftast för att skapa vågor.
+- `length(vector)` - Mäter ut längden av en vektor (aka. vektormagnituden). 
+     > Exempel: `length(v@v)` räknar ut hastigheten utifrån velocitets-vektorn
+- `distance(vector_a,vector_b)` - Mäter avståndet mellan två vektorer.
+
 ## Ordlista:
-* **Snippet**: Skriven kod. 
+* **Snippet**: Skriven kod. Ofta en eller flera rader som utför ett specifikt syfte.
