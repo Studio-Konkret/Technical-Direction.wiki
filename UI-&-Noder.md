@@ -15,43 +15,43 @@ Houdinis kontext-system separerar olika arbetsuppgifter i olika arbetsmiljöer. 
 
 Dessa kontexter innefattar:
 
-## **Object (OBJ)**
+## <img src="https://github.com/user-attachments/assets/90616096-31c7-4929-8ffa-17749d5a07f0"> **Object (OBJ)** 
 
-Här är scenen där du sätter ihop allt som ska synas i bild, geometri, ljussättning etc. OBS. detta är INTE 
+Här är scenen där du sätter ihop allt som ska synas i bild, geometri, ljussättning etc.
 
-## **Geometry (SOP)**
+## <img src="https://github.com/user-attachments/assets/f618e257-75ce-44f7-bf6e-2c63deaae5cf"> **Geometry (SOP)**
 
 Detta är den kontext de flesta håller sig till majoriteten av tiden. Här skapar och manipulerar du geometri och utför processer som påverkar dessa. Modelerings-kontexten kan man se det som.
 
-## **Dynamics (DOP)**
+## <img src="https://github.com/user-attachments/assets/a72c7665-fb9e-4767-8453-afda359796dc"> **Dynamics (DOP)**
 
 Simulerings-kontexten
 
-## **Shading (SHOP/MAT)**
+## <img src="https://github.com/user-attachments/assets/c3f12f53-0c7e-40c9-9f9e-f7307a3682af"> **Shading (SHOP/MAT)**
 
 SHOP och MAT är båda kontexter för shading. MAT har ersatt SHOP för att efterlikna VOP-kontexten.
 
-## **Rendering (ROP)**
+## <img src="https://github.com/user-attachments/assets/2a05c165-ddd9-4f61-8a87-12deafcca136"> **Rendering (ROP)**
 
 Här kan du använda dig av renderingsnoder ex. Mantra, Redshift, Octane etc. för att exportera ditt verk. Vissa ROP noder finns även i SOP för att exportera geometrisk data, t.ex. ROP Geometry Output, ROP Alembic osv.
 
-## **Compositing (COP/Copernicus)**
+## <img src="https://github.com/user-attachments/assets/deb408ab-85af-43e8-b06b-5dda34140346" width="50"> **Compositing (COP/Copernicus)**
 
 Där du manipulerar bilder. Kan användas både till compositing eller för att skapa texturer. Copernicus är det nya systemet från och med 20.5
 
-## **VEX (VOP)**
+## <img src="https://github.com/user-attachments/assets/3eb992f1-64fb-4320-a288-60031c060c1f"> **VEX (VOP)**
 
 VOPs är nodbaserad kodning och använder sig av VEX-språket. VOP noder går även att använda för shading-syften.
 
-## **Channel (CHOP)**
+## <img src="https://github.com/user-attachments/assets/719c1d25-0b19-4f53-8cc3-3f68f778488c"> **Channel (CHOP)**
 
 Används för att påverka animationsdata. Ett exempel på applikation är att lägga animationseffekter på redan existerande keyframes, t.ex. spring, jiggle, smoothing etc. Kan även användas för att bygga constraints mellan flera kanaler.
 
-## **Layout (LOP)**
+## <img src="https://github.com/user-attachments/assets/a17860f0-8581-40dd-b56d-db761a3bc450"> **Layout (LOP)**
 
 Uppfyller samma syfte som OBJ-kontexten. Är ett nyare assemble/layout miljö som är kompatibelt med USD-workflowet och låser upp möjlighet att rendera i den nya Karma renderaren.
 
-## **Tasks (TOP)**
+## <img src="https://github.com/user-attachments/assets/287279be-3bef-4e0d-aac7-cd7c44262b14"> **Tasks (TOP)**
 
 Noder för att automatisera vissa flerstegsprocesser. TOPs används främst vid exportering och caching. Även mycket effektivt för att generera wedges, dvs. massa olika varianter på geometrier. En applikation skulle kunna vara att du bygger ett system som skapar en version av en geometri, sätter in den i en turntable, renderar, lägger upp den på FrameIO och skickar mail till kunden, allt i ett knapptryck.
 
@@ -97,3 +97,6 @@ Syfte: Noden ignoreras.
 
 Kortkommando: Mittenmusklick  
 Syfte: Visa information om noden. Antal element, attribut, grupper, cooking time osv. ~~Inte riktigt en flagga på samma sätt men knappen ligger i samma radiala meny.~~  
+
+
+
