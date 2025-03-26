@@ -82,7 +82,7 @@ Byggd på OpenVDB ramverket och är ett mer optimerat sätt att representera öv
 
 &nbsp;
 
-<img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTF3cDV6eGhoMDY1bzdxOWdwZThhOGc4a2psZGFkanVhZm45OGMyNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4Ay627CJYDP42611He/giphy.gif" align="right" width="500">
+<img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTF3cDV6eGhoMDY1bzdxOWdwZThhOGc4a2psZGFkanVhZm45OGMyNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4Ay627CJYDP42611He/giphy.gif" align="right" width="500" title="VDB volyms aktiva voxlar representerade som boxar">
 
 #### Aktiva voxlar
 
