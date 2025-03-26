@@ -1,7 +1,7 @@
 # När du startar Houdini
 
 … möts du av de tre viktigaste panelerna: Nod-nätverket, parameterfönstret och viewporten. Parametrarna speglar de inställningar du kan ändra på noden du har selectat i nätverksfönstret och viewporten visar resulatet.   
-Nu befinner vi oss i OBJ-kontexten. För att utföra geometriska processer kan vi börja med att hovra musen över nätverkfönstret, tryck TAB för att få upp listan med noder du kan lägga ner, och skriv “geo” och tryck ENTER. 
+Nu befinner vi oss i OBJ-kontexten. För att utföra geometriska processer kan vi börja med att hovra musen över nätverkfönstret (node network), tryck TAB för att få upp listan med noder du kan lägga ner, och skriv “geo” och tryck ENTER. 
 
 <img src="https://github.com/user-attachments/assets/768317f6-5e12-42c4-ac11-70b348be6646">
 
