@@ -8,7 +8,7 @@ Exempel: 1.0 0.25 3.14 -33.52
 
 En integer är ett heltalsvärde och är användbart för att räkna antal av någonting, eller som ett index-värde för att identifiera olika objekt.
 
-Exempel: 1 -5 36 1111111111111112
+Exempel: 1 -5 36 2147483647
 
 ## String - Sträng
 
