@@ -1,5 +1,3 @@
-# HeightFields
-
 <img src="https://github.com/user-attachments/assets/aa1d2fd5-a81a-4e6b-a680-b9561dbc056c" align="center" width="600">
 
 ## Vad är ett Heightfield
