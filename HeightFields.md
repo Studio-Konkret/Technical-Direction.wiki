@@ -1,3 +1,7 @@
+# HeightFields
+
+<img src="https://github.com/user-attachments/assets/aa1d2fd5-a81a-4e6b-a680-b9561dbc056c" align="right" width="800">
+
 ## Vad är ett Heightfield
 
 Ett heightfield är en 2D-volym, primärt bestånde av fältet "height" som beskriver voxlarnas höjd i 3D-space.
