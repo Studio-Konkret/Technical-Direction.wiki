@@ -16,7 +16,7 @@ början och processas igen.
 	Användbart om operationen ska vara rekursiv.
 
 **Merge** börjar varje iteration på nytt och mergar ihop resultaten istället.   
-	Anändbart om du ska skapa ett antal geometrier med variationer för varje iteration, ex. stenar med noise offset baserat på iterationen.
+	Anändbart om du ska skapa ett antal geometrier med variationer för varje iteration, ex. stenar med randomiserad noise offset baserat på iterationen som seed.
 
 <img src="https://github.com/user-attachments/assets/7170dbe8-cbb8-4b1a-8aed-6fb13f28af6c" align="center" width="750">
 
