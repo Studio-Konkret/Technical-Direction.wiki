@@ -84,6 +84,5 @@ En lista över alla punkter/polygoner med alla attribut och dess värden.
 
 ## Resources
 
-https://www.sidefx.com/docs/houdini/model/attributes.html#geometry-components
-
-https://wiki.johnkunz.com/index.php?title=VEX_Attribute_Glossary
+- [**SideFX - Geometry Components**](https://www.sidefx.com/docs/houdini/model/attributes.html#geometry-components)
+- [**John Kunz - Attribute Glossary**](https://wiki.johnkunz.com/index.php?title=VEX_Attribute_Glossary)
