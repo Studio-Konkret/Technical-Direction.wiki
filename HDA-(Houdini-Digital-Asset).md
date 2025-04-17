@@ -118,7 +118,7 @@ När du känner dig klar eller vill testa din HDA kan du markera din asset gå u
 
 ## **Ändra inställningar**
 
-<img src="https://github.com/user-attachments/assets/3de86133-29f2-4ee2-b09b-682f20181aa9" align="right" width="200">
+<img src="https://github.com/user-attachments/assets/3de86133-29f2-4ee2-b09b-682f20181aa9" align="right" width="300">
 
 För att fortsätta göra ändringar i din HDA, till exempel parametrarna, behöver du öppna fönstret "Edit Operator Type Properties" som du får åtkomst till genom att selecta din hda, klicka på Asset > Edit Asset Properties... > [HDA:ns namn].
 
