@@ -133,7 +133,7 @@ Istället för att leta efter en exakt plats så kollar den utifrån var paramet
     
 * 
 
-## **Överkurs**
+## **Misc**
 
 ### **Inputs**
 
