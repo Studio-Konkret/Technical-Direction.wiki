@@ -171,6 +171,10 @@ Under “Edit Operator Type Properties” under “Parameters” om du selectar 
 
 &nbsp;
 
+### Var sparas HDA:n?
+
+Era tools sparas som .hda eller .hdalc och hamnar i `Dokument/houdini{din houdini version}/otls`
+
 ## Resources
 
 https://www.sidefx.com/docs/houdini/assets/index.html
