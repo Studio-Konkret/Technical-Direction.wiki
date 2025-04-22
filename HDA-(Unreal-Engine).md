@@ -24,6 +24,8 @@ Viktigt att nämna gällande licens så tillåter SideFX enbart 1-2 Houdini FX/I
 
 I Unreal kan du öppna Content Drawern, högerklicka och längst upp ska du trycka i Import, och välj din hda. Du ska nu kunna drag-and-droppa din Houdini Asset in i viewporten.
 
+> Vanligtvis sparas de HDA:s du skapar i mappen Dokument/houdini{din houdini-version}/otls
+
 I Outlinern kan du hitta din asset och selecta den för att få upp alla inställningar.
 
 Om du ser en grön text som säger "Houdini Engine Session READY" har du lyckats. Om den säger något annat kan det bero på något fel med licensen eller själva installationen.
