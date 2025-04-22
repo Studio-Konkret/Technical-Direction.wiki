@@ -36,5 +36,13 @@ Om du ser en grön text som säger "Houdini Engine Session READY" har du lyckats
 I Detail-panelen kan du scrolla new till Houdini Parameters. Här ligger alla parametrar du har promotat. Du kan justera parametrarnas värde och se att din HDA cookas enligt dina inställningar.
 
 ### Custom Inputs
-Om du har en HDA som förväntar sig en kurva eller annan geometri
-Under Houdini Inputs kan du
+Om du har en HDA som förväntar sig en kurva eller annan geometri måste du tilldela din HDA detta.
+
+#### Geometry Input
+Tar in en geometri från Content Drawern
+
+#### World Input
+Tar in geometri från din scen. För att selecta klickar du på Start Selection, sen selectar du geometri/-erna (enklast från Outlinern) och sen klickar du på Use Current.
+
+#### Curve Input
+Genererar en kurva som används som input. För att flytta kurvans punkter behöver du fört ha din HDA selectad, sen kan du se små gråa rutor som du dubbelklickar på så för du upp en transform handle, och nu kan du flytta kurvans punkter. Om du vill lägga till fler punkter så kan du dubbelklicka på en punkt, högerklicka och clicka Add Control Point. By default så är kurvan du ritar ut en polygon-kurva, om du vill använda bezier-kurva till exempel kan du klicka i Curve Type och välja Bezier.
