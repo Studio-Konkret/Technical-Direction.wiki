@@ -22,7 +22,7 @@ Viktigt att nämna gällande licens så tillåter SideFX enbart 1-2 Houdini FX/I
 
 ## Importera HDA:n
 
-I Unreal kan du öppna Content Browsern, högerklicka och längst upp ska du trycka i Import, och välj din hda. Du ska nu kunna drag-and-droppa din Houdini Asset in i viewporten.
+I Unreal kan du öppna Content Drawern, högerklicka och längst upp ska du trycka i Import, och välj din hda. Du ska nu kunna drag-and-droppa din Houdini Asset in i viewporten.
 
 I Outlinern kan du hitta din asset och selecta den för att få upp alla inställningar.
 
