@@ -14,7 +14,7 @@ Artisten som ska använda HDAn i Unreal måste ha Houdini Engine installerat.
 5. Leta fram din Houdini Engine directory. Den brukar du kunna hitta under:
    - `Program Files\Side Effects Software\Houdini Engine\Unreal\{din houdini version}\5.x` 
 6. Kopiera mappen "HoudiniEngine" och lägg den antingen under Unreal Engine programmets Plug-in folder, eller under ett specifikt projekt.
-   - **(Rekommenderas)** Unreal:s directory ligger: `\Epic Games\UE5.X\Engine\Plugins\Runtime` och i mappen "Runtime" lägger du Houdini Engine
+   - **(Rekommenderas)** Unreal:s directory ligger: `Program Files\Epic Games\UE5.X\Engine\Plugins\Runtime` och i mappen "Runtime" lägger du Houdini Engine
    - Unreal projektets directory är: `\Unreal Project\Plugins\Runtime` och i mappen "Runtime" lägger du Houdini Engine
 7. Öppna Unreal Engine och gå till Plugins och säkerställ att Houdini Engine är aktiverad.
 
