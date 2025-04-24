@@ -86,4 +86,5 @@ Vissa funktioner kräver att du specificerar vilken geometri som ska användas i
 ## Ordlista:
 * **Snippet**: Skriven kod. Ofta en eller flera rader som utför ett specifikt syfte.
 
-https://www.sidefx.com/docs/houdini/vex/snippets.html
+## Resources
+- [**SideFX - VEX Snippets**](https://www.sidefx.com/docs/houdini/vex/snippets.html)
