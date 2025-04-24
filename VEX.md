@@ -88,4 +88,4 @@ Vissa funktioner kräver att du specificerar vilken geometri som ska användas i
 
 ## Resources
 - [**SideFX - VEX Snippets**](https://www.sidefx.com/docs/houdini/vex/snippets.html)
-- [**CGWiki* - Joy of VEX*](https://tokeru.com/cgwiki/JoyOfVex.html)
+- [**CGWiki* - Joy of VEX**](https://tokeru.com/cgwiki/JoyOfVex.html)
