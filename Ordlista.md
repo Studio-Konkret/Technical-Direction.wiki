@@ -18,11 +18,11 @@
 
 **DOPS**	Dynamic operators, en kontext för simuleringar
 
-## Universal
-
 **Promote (Geometri)** Konverterar ett attribut/grupp från en elementtyp till en annan. Till exempel från punkter till primitiver.
 
 **Promote (Parameters)** Flyttar upp en given parameter från en nod till sin parent-nod. 
+
+## Universal
 	
 **Point**	Grundläggande byggsten för att bygga geometri, har en vector position
 
