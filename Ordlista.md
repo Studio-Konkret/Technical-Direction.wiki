@@ -48,6 +48,6 @@
 
 **Icke-destruktivt (Non-destructive)** Att arbetet är utfört med all historik tillgänglig så att man har möjlighet att gå tillbaka till start om man ska ändra något.
 
-**Procedurellt** Att en struktur eller byggs på specifika regler och gör att ändringar du gör automatiskt justerar resultatet mot ett konsekvent mål. Till exempel en skyskrapa baserad på en kub ska du kunna ändra skalan och proportionerna på och din procedurella setup ska kunna placera taket på rätt plats och sätta dit fönster och annat greeble proportionerligt till formen. 
+**Procedurellt** Att en struktur byggs på specifika regler och gör att ändringar du gör automatiskt justerar resultatet mot ett konsekvent mål. Till exempel en skyskrapa baserad på en kub ska du kunna ändra skalan och proportionerna på och din procedurella setup ska kunna placera taket på rätt plats och sätta dit fönster och annat greeble proportionerligt till formen. 
 
 
