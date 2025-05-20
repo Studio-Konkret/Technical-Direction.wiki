@@ -32,9 +32,9 @@
 
 **Volume**	Ett rasteriserat fält som antingen beskriver en densitet (tex ett moln) eller en yta
 
-**Sdf**	Signed distance field en volym som beskriver en yta där 0 är ytan, negativt är utsidan och positivt är insidan
+**Sdf**	Signed distance field en volym som beskriver en yta där 0 är ytan, negativt är insidan och positivt är utsidan
 
-**VDB**	Volumformat opensource
+**VDB**	Volymformat opensource
 
 **Promote (Geometri)** Konverterar ett attribut/grupp från en elementtyp till en annan. Till exempel från punkter till primitiver.
 
