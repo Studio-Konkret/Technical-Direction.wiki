@@ -42,4 +42,8 @@
 
 **Field** Ett sätt att beskriva värden eller en funktion som tilldelar ett värde över ett område ([se här om du är en visual learner](https://www.reddit.com/media?url=https%3A%2F%2Fpreview.redd.it%2Fyfm29qabdst91.png%3Fwidth%3D259%26format%3Dpng%26auto%3Dwebp%26s%3D8489aa15fdddd678b82bef57002a3ff41bf75e17)). I Houdini kan vi använda volymer som beskriver ett field. Inom simulering bygger vi [vector fields](https://www.youtube.com/watch?v=vAbAbfeg8gg) för att göra intressanta rörelser till simuleringar.
 
+**Icke-destruktivt (Non-destructive)** Att arbetet är utfört med all historik tillgänglig så att man har möjlighet att gå tillbaka till start om man ska ändra något.
+
+**Procedurellt** Att en struktur eller () byggs på specifika regler och gör att ändringar du gör automatiskt justerar resultatet mot ett konsekvent mål. Till exempel en skyskrapa baserad på en kub ska du kunna ändra skalan och proportionerna på och din procedurella setup ska kunna placera taket på rätt plats och sätta dit fönster och annat greeble proportionerligt till formen. 
+
 
