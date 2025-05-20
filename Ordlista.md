@@ -1,3 +1,5 @@
+## Houdini Specific
+
 **SOP**	Surface operator- En nod som existerar på objekt nivå, tex en transformation, extrude, bend eller liknande
 
 **VOP**	Vector operator . något som påverkar på en lägre nivå än en sop, och itererar över samtliga punkter, vertesies, volumer eller primitives. Nod versionen av vex
@@ -15,6 +17,8 @@
 **TOPS**	Task operator network - Houdinis pdg (procedrual dependecy graph) system, ett system för att automatisera arbetsflöden
 
 **DOPS**	Dynamic operators, en kontext för simuleringar
+
+## Universal
 
 **Promote (Geometri)** Konverterar ett attribut/grupp från en elementtyp till en annan. Till exempel från punkter till primitiver.
 
