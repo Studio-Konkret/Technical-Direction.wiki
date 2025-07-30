@@ -63,6 +63,7 @@
 * Resultatet av en vellum simulering är mycket beroende av geometrins upplösning samt antalet substeps och beteendet på constraints kan ändras drastiskt. T.ex. en tygbit med stretchstiffness på max och hög polycount kan stretchas om du har för få substeps.  
 * Vellum kan ibland ha lite svårt med kollision och om en punkt hamnar inuti ett kollisionsobjekt kan den fastna där.  
 * Eftersom vellum simulerar över punkter har du möjlighet att använda dig av POP microsolvers, t.ex. POP Wind.
+* Beroende på mängd styvhet (stiffness) vill vellum-objekt alltid återgå till sin rest-state. Dvs. Den form geometrin hade innan constraintsen konfigurerats.
 
 ### Resources:
 
