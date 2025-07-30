@@ -4,7 +4,7 @@
 <img src="https://github.com/user-attachments/assets/c3020914-35ac-4f1c-a95b-c3f109994dbf" align="right" width="300">
 
 * **Cloth**
-  * Gör att geometrin beter sig som tyg  
+  * Gör att geometrin beter sig som tyg och inkluderar styvhet i både streching och bending.  
 * **Pin**
   * Pinnade punkter behåller sin ursprungliga position  
   * Det finns tre typer av pins:  
