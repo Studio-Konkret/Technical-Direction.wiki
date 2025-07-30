@@ -8,7 +8,7 @@
 * **Pin**
   * Pinnade punkter behåller sin ursprungliga position  
   * Det finns tre typer av pins:  
-    * Permanent: Hard Constraints och de pinnade punkterna inkluderas aldrig i simuleringen   
+    * Permanent: Hard Constraints och de pinnade punkterna är inte dynamiska.
     * Stopped: Också hard constraints men de pinnade punkterna har möjlighet att bli frisläppta och dynamiska under simuleringen.  
     * Soft: Bildar stretchbara constraints  
   * Om du har animerad geometri kan du klicka i “Match Animation” för att de pinnade punkterna animeras under simuleringen  
