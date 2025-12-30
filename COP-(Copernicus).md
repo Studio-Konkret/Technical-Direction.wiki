@@ -1,0 +1,19 @@
+# COP (Copernicus)
+
+COPs är Houdinis inbyggda bildhanterings kontext och används framförallt till Compositing, Procedurell Textur-Generering och Texture Baking. 
+
+## Bakgrund
+COPs bilder är i grunden 2D-volymer, alltså voxlar som kan bestå av float värden, eller Vector3-värden för att beskriva färg, eller Vector4 för RGBA. Det faktum att bilden är representerad som en 2D-volym, kanske inte rakt av är särskilt anmärkningsvärt, 
+
+## Datatyper
+COPs, likt attribut, jobbar mellan olika datatyper. Ni har redan bekantat er med de flesta, men i COPs kan de ha andra termer, så nedan kommer en liten lathund:
+
+| COPs datatyp | Allmän term | Beskrivning |
+|--------------|-------------|-------------|
+| Mono | Float | Ett skalärt värde, oftast mellan 0-1 |
+| RGB | Vector3 | Beskriver primärt färg, men kan även användas för att beskriva Position eller Normal | 
+| RGBA | Vector4 | Färg med en extra kanal för Alpha |
+| UV | Vector2 | En tvådimensionell färg som används för projicering, likt UV på geometri |
+| ID | Integer | Beskriver heltal och kan användas för att randomisera operationer för varje del med unikt integer-värde. T.ex. färg, offsets etc. Visualiseras som slumpmässiga färger|
+| Geometry | N/A | Du kan importera geometri från SOPs som du kan använda för att förhandsvisa hur texturer representeras på den, eller för att rasterisera attribut från geometrin |
+
