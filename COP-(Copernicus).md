@@ -2,6 +2,8 @@
 
 COPs är Houdinis inbyggda bildhanterings kontext och används framförallt till Compositing, Procedurell Textur-Generering och Texture Baking. 
 
+Arbetssättet i COPs påminner en hel del om Substance Designer, men har möjligeten att rasterisera geometri och attribut.
+
 ## Bakgrund
 COPs bilder är i grunden 2D-volymer, alltså voxlar som kan bestå av float värden, eller Vector3-värden för att beskriva färg, eller Vector4 för RGBA. Det faktum att bilden är representerad som en 2D-volym, kanske inte rakt av är särskilt anmärkningsvärt, 
 
