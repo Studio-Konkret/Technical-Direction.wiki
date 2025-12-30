@@ -17,5 +17,5 @@ COPs, likt attribut, jobbar mellan olika datatyper. Ni har redan bekantat er med
 | RGBA | Vector4 | Färg med en extra kanal för Alpha |
 | UV | Vector2 | En tvådimensionell färg som används för projicering, likt UV på geometri |
 | ID | Integer | Beskriver heltal och kan användas för att randomisera operationer för varje del med unikt integer-värde. T.ex. färg, offsets etc. Visualiseras som slumpmässiga färger|
-| Geometry | N/A | Du kan importera geometri från SOPs som du kan använda för att förhandsvisa hur texturer representeras på den, eller för att rasterisera attribut från geometrin |
+| Geometry | N/A | Du kan importera geometri från SOPs som du kan använda för att förhandsvisa hur texturer representeras på den, eller för att rasterisera attribut från geometrin. (SOP Import noden används för detta) |
 
