@@ -32,4 +32,9 @@ Om du transformerar ett lager för att exponera pixlar som ligger utanför bilde
 | Wrap | Tilear/Repeterar lagret. | <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/d8dd3db0-2afb-4b8f-b246-ed1c5a087f8a" /> |
 | Clip | Oklart vad skillnaden är mellan denna och Constant.  | <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/5136999c-edda-4973-bbad-0054bf50b150" /> |
 
+Värt att känna till är att noder som Transform COP har en parameter där man kan specificera Border behavior. By default kör den på Auto, vilket innebär att den väljer den Border type som lagret har som attribut. Man kan ställa in lagrets Border Type med en Layer Properties COP.
+
+### Type Info
+Lagrets type påverkar inte något värde i lagret, utan enbart hur lagret visualiseras i viewporten. 
+Generellt inget ni behöver bry er om, de flesta noder sköter detta åt er. Läs mer om olika Types på SideFX [dokumentation](https://www.sidefx.com/docs/houdini/copernicus/glossary.html#type_info)
 
