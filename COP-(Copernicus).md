@@ -30,6 +30,6 @@ Om du transformerar ett lager för att exponera pixlar som ligger utanför bilde
 | Clamp | Applicerar kantens värde till alla nya pixlar | <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/96c3464d-5317-4d19-9708-28c3a090427b" /> |
 | Mirror | Speglar lagret tiled | <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/ad863805-e3f2-4c00-aa0c-109a9bbf2230" /> |
 | Wrap | Tilear/Repeterar lagret. | <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/d8dd3db0-2afb-4b8f-b246-ed1c5a087f8a" /> |
-| Clip | Oklart vad skillnaden är mellan denna och Constant. SideFX dokumentation beskriver dessa precis likadant men Constant verkar även sätta kantpixlarna till 0 medan Clip behåller dess värden. Oklart.. | <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/5136999c-edda-4973-bbad-0054bf50b150" /> |
+| Clip | Oklart vad skillnaden är mellan denna och Constant.  | <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/5136999c-edda-4973-bbad-0054bf50b150" /> |
 
 
