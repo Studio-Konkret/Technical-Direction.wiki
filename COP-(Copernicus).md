@@ -66,3 +66,19 @@ COPs har likt Substance Painter sätt att baka attribut från geometrier till te
 2. Skapa ett COP nätverk och lägg ut en SOP Import nod, och i parametern "SOP Path" väljer du noden med geometrin och ditt custom attribut.
 <img width="400" alt="image" align="center" src="https://github.com/user-attachments/assets/77f69401-a4fd-4802-89b4-e857daafadbd" />
 <img width="400" alt="image" align="center" src="https://github.com/user-attachments/assets/65c89253-0e73-4aee-b0a4-33759b49b2f8" />
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+3. Innan du rasteriserar attributen måste geometrin läggas i 
