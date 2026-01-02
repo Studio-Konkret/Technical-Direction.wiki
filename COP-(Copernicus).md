@@ -38,3 +38,31 @@ Värt att känna till är att noder som Transform COP har en parameter där man 
 Lagrets type påverkar inte något värde i lagret, utan enbart hur lagret visualiseras i viewporten. 
 Generellt inget ni behöver bry er om, de flesta noder sköter detta åt er. Läs mer om olika Types på SideFX [dokumentation](https://www.sidefx.com/docs/houdini/copernicus/glossary.html#type_info)
 
+## Baking
+COPs har likt Substance Painter sätt att baka attribut från geometrier till texture-maps. 
+
+### Attribute baking (exempel-workflow)
+1. Börja med att etablera ett attribut på din UV-mappade geometri. I detta exemplet ritar jag attributet `f@mask`.
+<img width="400" alt="image" align="right" src="https://github.com/user-attachments/assets/e8337b7a-61ad-4eed-a45e-6276f7ad387c" />
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+2. Skapa ett COP nätverk och lägg ut en SOP Import nod, och i parametern "SOP Path" väljer du noden med geometrin och ditt custom attribut.
+<img width="400" alt="image" align="right" src="https://github.com/user-attachments/assets/77f69401-a4fd-4802-89b4-e857daafadbd" />
+<img width="400" alt="image" align="right" src="https://github.com/user-attachments/assets/65c89253-0e73-4aee-b0a4-33759b49b2f8" />
