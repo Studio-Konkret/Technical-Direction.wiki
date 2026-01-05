@@ -288,9 +288,28 @@ Mer om [Bake Geometry Textures](https://www.sidefx.com/docs/houdini/nodes/cop/ba
 ## SDF-shapes
 _WIP_
 
-<img align="right" height="500" alt="image" src="https://github.com/user-attachments/assets/5b9a49c3-465d-43d1-ad37-cd4586bbddd8" />
+När man skapar former i COPs använder man sig av SDF:er. Ni känner säkert igen den termen från [[Volymer]], och i COPs är det byggt på precis samma grund. En SDF är under huven en float gradient som går positivt och negativt. De pixlar med värdet 0 beskriver var kanten befinner sig, positiva pixlar beskriver hur långt utanför kanten de beffinner sig och vice versa.
 
-När man skapar former i COPs använder man sig av SDF:er. Ni känner säkert igen den termen från [Volymer]
+Nedan ser ni hur SDF:er visualiseras i COPs, respektive hur samma bild ser ut när man tittar på den i dess råa värden
+
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/7e139acd-7070-441e-a005-271f689f1453" />
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/c1b52734-2cad-4092-b3f7-13663b752e92" />
+
+Här kommer ett par användbara SDF-noder:
+
+| Nod | Beskrivning |
+|-----|-------------|
+| SDF Shape | Skapar en SDF form och har ett helt bibliotek med olika presets |
+| SDF Blend | Tillåter dig att utföra boolean operationer mellan två olika SDF shapes |
+| SDF to Mono | Konverterar din SDF Shape till en svartvit mask |
+| Mono to SDF | Bygger en SDF shape från en svartvit mask |
+
+**Tips:**
+
+Jag tycker det är smidigt att använda "Layer Properties" COP och sätta SDF shapen till "None", och därefter lägga ut en "Remap" COP för att använda rampen och remappa till lite kul höjdskillnader. 
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/e5564505-94ae-4424-8dbd-e776e1c7197b" />
+
 
 ***
 
