@@ -256,6 +256,10 @@ När man bakar detaljer på det här sättet är det inte suuuper viktigt att UV
 
 ***
 
+<img width="450" align="right" alt="image" src="https://github.com/user-attachments/assets/ac037331-7376-4e78-9e42-5551f1b79fb1" />
+
+**Resultat**
+
 Mer om [Bake Geometry Textures](https://www.sidefx.com/docs/houdini/nodes/cop/bakegeometrytextures.html) på SideFX dokumentation.
 
 
@@ -263,5 +267,55 @@ Mer om [Bake Geometry Textures](https://www.sidefx.com/docs/houdini/nodes/cop/ba
 
 &nbsp;
 
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+
+***
+## SDF-shapes
+_Coming soon_
+
 ***
 
+## Spaces
+_Coming soon_
+
+***
+
+## Slap Comp
+_Coming soon_
+
+***
+
+## Export
+_Coming soon_
+
+***
+
+## UDIMs
+_Coming soon_
+
+***
+
+## Unreal Engine Material
+_Coming soon_
+
+***
+
+
+## COPs Caveats
+
+* COPs är fortfarande relativt nytt och tenderar att vara någorlunda instabilt. I min erfarenhet börjar Houdini sluta ge respons varje 10-30 minuter. Därför ser jag till att alltid ha en tom houdini session uppe i bakgrunden så att när Houdini inte vill samarbeta så kan jag spara, stänga ner och öppna snabbt i den andra sessionen. 
+
+* 
