@@ -341,6 +341,9 @@ Då kommer detta materialet, genererat i COPs automatiskt appliceras på din geo
 
 <img width="1200" height="477" alt="image" src="https://github.com/user-attachments/assets/af2e2c67-5f10-4df0-ace8-f1e5ae87af05" />
 
+<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeWN2N3Q3N2l4bWp1OTNldjlrZHlzcGNwNTlpcnBkamQzejQweWg3dSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/OWQhsPnDDDwVvYEaiq/giphy.gif">
+
+
 
 ***
 
