@@ -131,7 +131,7 @@ Low poly: Den slutgiltiga geometrin och är den som innehåller UVn
 High poly: Geometrin med alla detaljer
 
 Cage: Ett hölje runt geometrin. Används för att skicka ut rays för att mäta height, normaler, ambient occlusion m.m. Kan skapas exempelvis genom att ta 
-high-polyn och lägga en "Shrinkwrap" SOP, och dra lite i "shrink amount" så att höljet ligger strax utanför geometrin. Du kan även ta low-polyn och lägga en "Peak" SOP för att trycka ut geometrin.
+geometrin och lägga en "Shrinkwrap" SOP, och dra lite i "shrink amount" så att höljet ligger strax utanför geometrin. Du kan även ta low-polyn och lägga en "Peak" SOP för att trycka ut geometrin.
 
 
 
@@ -171,9 +171,9 @@ Sedan behöver du preppa de tre varianterna av geometrin innan vi tar in dem i C
 
 <img width="1871" align="right" alt="image" src="https://github.com/user-attachments/assets/5cf849b2-0e73-4484-9454-f075c4e6e576" />
 
+&nbsp;
 
 ***
-
 
 3. Ni märker säkert att vissa kanter är för skarpa. Detta kommer orsaka problem när vi renderar denna eftersom den kommer få konstig shading. Vi löser detta enklast med en "Normal" SOP och sätter Cusp Angle till 180 grader så att alla normaler smoothas.
 
@@ -189,7 +189,42 @@ Sedan behöver du preppa de tre varianterna av geometrin innan vi tar in dem i C
 
 jk, det är faktiskt inte jättesvårt. 
 
-När man bakar detaljer på det här sättet är det inte suuuper viktigt att UVn har snygga edge-flows, så länge alla shells är så lite distortade som möjligt. I Houdini 21.0 kom en ny nod vid namn "UV Flatten from Points" som tar punkter från input 2 och splittar upp geometrin i UV-shells likt en [Voronoi](https://en.wikipedia.org/wiki/Voronoi_diagram) operation. Punkterna till input 2 kan skapas med en "Scatter" SOP, och i mitt fall gör jag att den genererar 15 punkter. Det tyckte jag var en sweet spot så att den generar tillräckligt många shells så att det blir så lite distortion som möjligt, men få nog att det inte blir för många kanter.
+När man bakar detaljer på det här sättet är det inte suuuper viktigt att UVn har snygga edge-flows, så länge alla shells är så lite distortade som möjligt. I Houdini 21.0 kom en ny nod vid namn "UV Flatten from Points" SOP som tar punkter från input 2 och splittar upp geometrin i UV-shells likt en [Voronoi](https://en.wikipedia.org/wiki/Voronoi_diagram) operation. Punkterna till input 2 kan skapas med en "Scatter" SOP, och i mitt fall gör jag att den genererar 15 punkter. Det tyckte jag var en sweet spot så att den generar tillräckligt många shells så att det blir så lite distortion som möjligt, men få nog att det inte blir för många kanter.
 
 <img width="1606" align="right" alt="image" src="https://github.com/user-attachments/assets/d114fb9c-898d-4bd7-ac4a-ec2816f62ae0" />
+
+&nbsp;
+
+***
+
+5. Nu är vi klara med Low-polyn och kan gå over till Cage. I det här fallet körde jag en "Shrinkwrap" SOP och därefter en "Peak" SOP för att trycka ut höljet en liten bit utanför geometrin. 
+<img width="1591" align="right" alt="image" src="https://github.com/user-attachments/assets/2a814b78-8e95-4089-99fb-7856751c6741" />
+
+&nbsp;
+
+***
+
+<img width="450" align="right" alt="image" src="https://github.com/user-attachments/assets/72db5091-c429-4894-9a22-10921923eb5f" />
+
+6. Skapa ett COP nätverk. För att utfära bakningen har SideFX annordnat ett nod-recept med en färdig setup, vilket du kommer åt genom att lägga ner en "Bake Setup" COP. Då ser du att du får ut 3 stycken "SOP Import" COP, inkopplade till en Bake Geometry Texture. Gå in till varje "SOP Import" COP och hänvisa till respektive geometri.
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+***
+
+<img width="450" align="right" alt="image" src="https://github.com/user-attachments/assets/7be144aa-0b61-4eaf-9a23-61254102a8c9" />
+
+7. Glöm inte att aktivera "Enable UV Boundary Filling" för att slippa knasiga kanter.
 
