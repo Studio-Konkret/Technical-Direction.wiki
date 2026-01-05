@@ -311,6 +311,19 @@ _Coming soon_
 ## UDIMs
 _Coming soon_
 
+COPs har börjat introducera sätt att hantera UDIMs i arbetsflödet,
+
+Säg att du har en modell vars UV är utspridd över ett par UDIMs.
+
+<img width="1290" align="right" alt="image" src="https://github.com/user-attachments/assets/ac9e97fa-4121-41fe-bf2e-d3773ad7889a" />
+
+Det du behöver göra i COPs är att du lägger ut en "Layer" COP som bara skapar ett tomt lager, och kopplar in den i en "Match UDIM" COP. Detta gör det möjligt för COPs image space att flytta sig 1 unit i X för att kunna hämta in nästa UDIM. Det som gör det lite bökigt i Houdini är att man bara kan titta på en UDIM i taget.
+
+<img width="1734" align="right" alt="image" src="https://github.com/user-attachments/assets/fe85f998-292a-4b4e-802f-7ffed15a7d00" />
+
+Det som gör det ännu jobbigare är att "Preview Material" COP har inte möjlighet att kunna läsa in alla UDIMs samtidigt. Detta kan komma att ändras i kommande versioner men nu när jag skriver detta (Jan 2026) så är det inte möjligt.  
+
+
 ***
 
 ## Unreal Engine Material
