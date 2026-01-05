@@ -120,7 +120,7 @@ Tänk på att parametern "Edge Offset" tenderar att vara för hög. Ofta får ja
 
 ### High-/Low-poly baking (exempel-workflow)
 
-<img width="734" align="right" alt="image" src="https://github.com/user-attachments/assets/a480601f-9c8f-4a3a-89c6-524e4234e339" />
+<img width="450" align="right" alt="image" src="https://github.com/user-attachments/assets/a480601f-9c8f-4a3a-89c6-524e4234e339" />
 
 När du gör assets (ofta till spel) förekommer det att du sculptar fram detaljer på en high-poly geometri, som du sedan bakar ner som en Normal-map och/eller Displacement-map som du kan använda på en low-poly variant av geometrin. På så sätt kan du jobba med en optimerad geometri men behålla detaljerna. 
 
