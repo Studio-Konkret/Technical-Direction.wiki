@@ -63,6 +63,8 @@ COPs har likt Substance Painter sätt att baka attribut från geometrier till te
 
 &nbsp;
 
+***
+
 2. Skapa ett COP nätverk och lägg ut en SOP Import nod, och i parametern "SOP Path" väljer du noden med geometrin och ditt custom attribut.
 <img width="400" alt="image" align="center" src="https://github.com/user-attachments/assets/77f69401-a4fd-4802-89b4-e857daafadbd" />
 <img width="400" alt="image" align="center" src="https://github.com/user-attachments/assets/65c89253-0e73-4aee-b0a4-33759b49b2f8" />
@@ -73,6 +75,8 @@ COPs har likt Substance Painter sätt att baka attribut från geometrier till te
 
 &nbsp;
 
+***
+
 3. Innan du rasteriserar attributen måste geometrin läggas i COPs texture space (vilket bara innebär att geometrin måste ligga inom -1 till 1 i X-axeln och -1 till 1 i Y-axeln). Geometrin måste även plattas ut i förhållande till dess UV-mappning. Båda dessa operationer görs med en "Rasterize Setup" COP, och i parametern "Space" ställer du in UVs.
 <img width="1698" align="right" alt="image" src="https://github.com/user-attachments/assets/bde0017b-c4d5-4fb5-9848-e11946c37994" />
 
@@ -80,14 +84,112 @@ COPs har likt Substance Painter sätt att baka attribut från geometrier till te
 
 &nbsp;
 
+***
+
 4. Nu för att rasterisera attributen till bild-pixlar kopplar du in en "Rasterize Geometry" COP. För att lägga till nya attribut att rasterisera klickar du på plus-tecknet vid "Number of Attributes". ställer in korresponderande datatyp (i det här fallet "Mono", eftersom attributet mask är en float) och sedan skriver in "mask" i "Name".
 <img width="1822" align="right" alt="image" src="https://github.com/user-attachments/assets/974b7c12-0f23-4656-a0b7-c02d22cf1f21" />
 
 &nbsp;
+
+***
 
 5. Om du vill förhandsvisa texturen som ett material på geometrin så kan du lägga ut en "Preview Material" COP, där du kopplar in geometrin från SOP Import i inputen "geo" och texturen för mask in i "basecolor".
 <img width="1407" align="right" alt="image" src="https://github.com/user-attachments/assets/50cf2f76-f0fa-4924-a650-3183837eb937" />
 
 &nbsp;
 
-6. Nu kanske du märker en del svarta linjer som ser off ut. Detta händer pga att pixlar 
+***
+
+6. Nu kanske du märker en del svarta linjer som ser off ut. Detta händer pga att pixlar vid kanten av UV-shells blendas med tomma pixlar utanför. Detta är ett känt problem vid texturering och den vanligaste metoden för att lösa detta är expandera kant-pixlarna ut över kanten. Program som Substance Painter gör detta med ett knapp-tryck vid export, men i Houdini måste man använda en nod som heter "Extrapolate Boundaries"
+
+Denna nod kräver två inputs, source: bild-lagret som ska expanderas, och fillarea: som är en svartvit mask som beskriver vad som är och inte är del av uv-shellsen, så att Extrapolate Boundaries vet var kanten befinner sig. By default så outputar "Rasterize Geometry" ett laer som heter "intrinsic:alpha". Denna kan du använda till "fillarea". 
+
+Tänk på att parametern "Edge Offset" tenderar att vara för hög. Ofta får jag ett bättre resultat när jag stället in den på `-0.001`.
+
+&nbsp;
+
+<img width="1767" align="right" alt="image" src="https://github.com/user-attachments/assets/6d02691c-6966-4857-8c18-7df71817d4ce" />
+
+&nbsp;
+
+&nbsp;
+
+
+***
+
+
+### High-/Low-poly baking (exempel-workflow)
+
+<img width="734" align="right" alt="image" src="https://github.com/user-attachments/assets/a480601f-9c8f-4a3a-89c6-524e4234e339" />
+
+När du gör assets (ofta till spel) förekommer det att du sculptar fram detaljer på en high-poly geometri, som du sedan bakar ner som en Normal-map och/eller Displacement-map som du kan använda på en low-poly variant av geometrin. På så sätt kan du jobba med en optimerad geometri men behålla detaljerna. 
+
+En quick rundown för den konventionella processen är att man har tre varianter av geometrin: en High-poly, en Low-poly och en Cage. 
+
+Low poly: Den slutgiltiga geometrin och är den som innehåller UVn
+
+High poly: Geometrin med alla detaljer
+
+Cage: Ett hölje runt geometrin. Används för att skicka ut rays för att mäta height, normaler, ambient occlusion m.m. Kan skapas exempelvis genom att ta 
+high-polyn och lägga en "Shrinkwrap" SOP, och dra lite i "shrink amount" så att höljet ligger strax utanför geometrin. Du kan även ta low-polyn och lägga en "Peak" SOP för att trycka ut geometrin.
+
+
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+Nu till själva workflowet:
+
+1. Skapa en high-poly geometri med mycket detaljer. I detta exemplet gör jag en sfär och använder SDF operationer för att etablera detaljerna.
+
+<img width="1441" align="right" alt="image" src="https://github.com/user-attachments/assets/67eb7a7c-a772-409e-bf4d-feb3c504775d" />
+
+Sedan behöver du preppa de tre varianterna av geometrin innan vi tar in dem i COPs.
+
+&nbsp;
+
+<img width="1457" align="right" alt="image" src="https://github.com/user-attachments/assets/7097e740-1240-4215-b6ab-b07a26fda342" />
+
+&nbsp;
+
+
+***
+
+
+2. Vi börjar med Low (du behöver inte göra något med High). Först tar jag high-poly geometrin till en "Poly Reduce" SOP och ställer in så att den bara behåller 2% av polygonerna. Den siffran är oviktig, det var bara något som funkade i just denna situation. Det är en balansgång mellan att få geometrin så low-poly man kan, utan att siluetten ser för kantig ut.
+
+<img width="1871" align="right" alt="image" src="https://github.com/user-attachments/assets/5cf849b2-0e73-4484-9454-f075c4e6e576" />
+
+
+***
+
+
+3. Ni märker säkert att vissa kanter är för skarpa. Detta kommer orsaka problem när vi renderar denna eftersom den kommer få konstig shading. Vi löser detta enklast med en "Normal" SOP och sätter Cusp Angle till 180 grader så att alla normaler smoothas.
+
+<img width="1801" align="right" alt="image" src="https://github.com/user-attachments/assets/61cfb707-f533-4e1c-89ac-28cb07fa1fae" />
+
+&nbsp;
+
+***
+
+4. Nu behöver vi UV-mappa geometrin. 
+
+<img width="400" src="https://media1.tenor.com/m/Bi5t9IXWlEkAAAAd/funny-sad-emoji-getting-disintegrated-into-dust.gif">
+
+jk, det är faktiskt inte jättesvårt. 
+
+När man bakar detaljer på det här sättet är det inte suuuper viktigt att UVn har snygga edge-flows, så länge alla shells är så lite distortade som möjligt. I Houdini 21.0 kom en ny nod vid namn "UV Flatten from Points" som tar punkter från input 2 och splittar upp geometrin i UV-shells likt en [Voronoi](https://en.wikipedia.org/wiki/Voronoi_diagram) operation. Punkterna till input 2 kan skapas med en "Scatter" SOP, och i mitt fall gör jag att den genererar 15 punkter. Det tyckte jag var en sweet spot så att den generar tillräckligt många shells så att det blir så lite distortion som möjligt, men få nog att det inte blir för många kanter.
+
+<img width="1606" align="right" alt="image" src="https://github.com/user-attachments/assets/d114fb9c-898d-4bd7-ac4a-ec2816f62ae0" />
+
