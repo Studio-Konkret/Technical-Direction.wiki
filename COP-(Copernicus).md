@@ -293,6 +293,15 @@ _Coming soon_
 ## Cables
 _Coming soon_
 
+Kort och gott så är cables en "ny" datatyp i COPs som gör det möjligt att lägga ihop flera lager till en och samma connection.
+
+Säg att du har alla dina texture-maps, Base Color, Roughness, Normal och Displacement, och du behöver blurra alla maps. Förr så behövde man lägga ut en Blur nod för varje map och se till att alla blurrar samma mängd. Men nu med cables har du möjlighet att packa ihop alla maps till en koppling och blurra alla samtidigt. Fett va!
+
+Även ett smidigt sätt att kunna blenda olika material på textur-nivå
+
+<img width="1562" height="725" alt="image" src="https://github.com/user-attachments/assets/706eedad-6fe5-4464-934b-dac88da1c4b3" />
+
+
 ***
 
 ## Spaces
