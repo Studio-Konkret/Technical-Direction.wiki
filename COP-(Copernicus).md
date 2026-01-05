@@ -228,3 +228,40 @@ När man bakar detaljer på det här sättet är det inte suuuper viktigt att UV
 
 7. Glöm inte att aktivera "Enable UV Boundary Filling" för att slippa knasiga kanter.
 
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+***
+
+Mer om [Bake Geometry Textures](https://www.sidefx.com/docs/houdini/nodes/cop/bakegeometrytextures.html) på SideFX dokumentation.
+
+
+&nbsp;
+
+&nbsp;
+
+***
+
