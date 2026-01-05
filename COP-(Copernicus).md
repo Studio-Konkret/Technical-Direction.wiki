@@ -286,12 +286,15 @@ Mer om [Bake Geometry Textures](https://www.sidefx.com/docs/houdini/nodes/cop/ba
 
 ***
 ## SDF-shapes
-_Coming soon_
+_WIP_
+
+<img align="right" height="500" alt="image" src="https://github.com/user-attachments/assets/5b9a49c3-465d-43d1-ad37-cd4586bbddd8" />
+
+När man skapar former i COPs använder man sig av SDF:er. Ni känner säkert igen den termen från [Volymer]
 
 ***
 
 ## Cables
-_Coming soon_
 
 Kort och gott så är cables en "ny" datatyp i COPs som gör det möjligt att lägga ihop flera lager till en och samma connection.
 
@@ -320,7 +323,7 @@ _Coming soon_
 ***
 
 ## UDIMs
-_Coming soon_
+_WIP_
 
 COPs har börjat introducera sätt att hantera UDIMs i arbetsflödet,
 
