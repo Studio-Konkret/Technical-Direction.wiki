@@ -2,7 +2,7 @@
 
 <img width="853" height="479" alt="image" src="https://github.com/user-attachments/assets/f198326c-2f05-45bd-a921-a12a9bf0891d" />
 
-COPs är Houdinis inbyggda bildhanterings kontext och används framförallt till Compositing, Procedurell Textur-Generering och Texture Baking. 
+COPs är Houdinis inbyggda bildhanterings-kontext och används framförallt till Compositing, Procedurell Textur-Generering och Texture Baking. 
 
 Arbetssättet i COPs påminner en hel del om Substance Designer, men har möjligeten att rasterisera geometri och attribut likt Substance Painter och Mari.
 
