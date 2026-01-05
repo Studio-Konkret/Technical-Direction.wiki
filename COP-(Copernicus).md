@@ -1,5 +1,7 @@
 # COP (Copernicus)
 
+<img width="853" height="479" alt="image" src="https://github.com/user-attachments/assets/f198326c-2f05-45bd-a921-a12a9bf0891d" />
+
 COPs är Houdinis inbyggda bildhanterings kontext och används framförallt till Compositing, Procedurell Textur-Generering och Texture Baking. 
 
 Arbetssättet i COPs påminner en hel del om Substance Designer, men har möjligeten att rasterisera geometri och attribut likt Substance Painter och Mari.
@@ -12,7 +14,7 @@ COPs, likt attribut, jobbar mellan olika datatyper. Ni har redan bekantat er med
 
 | COPs datatyp | Allmän term | Beskrivning |
 |--------------|-------------|-------------|
-| Mono | Float | Ett skalärt värde, oftast mellan 0-1 |
+| Mono | Float | Ett skalärt värde |
 | RGB | Vector3 | Beskriver primärt färg, men kan även användas för att beskriva Position eller Normal | 
 | RGBA | Vector4 | Färg med en extra kanal för Alpha |
 | UV | Vector2 | En tvådimensionell färg som används för projicering, likt UV på geometri |
@@ -131,7 +133,7 @@ Low poly: Den slutgiltiga geometrin och är den som innehåller UVn
 High poly: Geometrin med alla detaljer
 
 Cage: Ett hölje runt geometrin. Används för att skicka ut rays för att mäta height, normaler, ambient occlusion m.m. Kan skapas exempelvis genom att ta 
-geometrin och lägga en "Shrinkwrap" SOP, och dra lite i "shrink amount" så att höljet ligger strax utanför geometrin. Du kan även ta low-polyn och lägga en "Peak" SOP för att trycka ut geometrin.
+geometrin och lägga en "Shrinkwrap" SOP, och dra lite i "shrink amount" så att höljet ligger strax utanför geometrin. Du kan även ta low-polyn och lägga en "Peak" SOP för att trycka ut geometrin och använda som Cage.
 
 
 
@@ -324,10 +326,21 @@ Det du behöver göra i COPs är att du lägger ut en "Layer" COP som bara skapa
 Det som gör det ännu jobbigare är att "Preview Material" COP har inte möjlighet att kunna läsa in alla UDIMs samtidigt. Detta kan komma att ändras i kommande versioner men nu när jag skriver detta (Jan 2026) så är det inte möjligt.  
 
 
+
 ***
 
 ## Unreal Engine Material
-_Coming soon_
+
+Säg att du jobbar på en procedurellt asset tool som är tänk att användas i Unreal och den behöver en någorlunda custom textur. Då är det så enkelt som att inom samma HDA låta geometrin gå in i COPs, applicera dina texturer med en "Preview Material" COP och sen låta detta COP-nätverk gå in till output för HDAn. 
+
+<img height="350" align="left" alt="image" src="https://github.com/user-attachments/assets/1dbd9a1e-a8f1-438c-b4d5-34aef2342294" />
+
+<img height="350" align="center" alt="image" src="https://github.com/user-attachments/assets/85870f40-7397-4db5-9609-ec382e468adf" />
+
+Då kommer detta materialet, genererat i COPs automatiskt appliceras på din geometri i Unreal Engine i samma process
+
+<img width="1200" height="477" alt="image" src="https://github.com/user-attachments/assets/af2e2c67-5f10-4df0-ace8-f1e5ae87af05" />
+
 
 ***
 
