@@ -81,4 +81,38 @@ COPs har likt Substance Painter sätt att baka attribut från geometrier till te
 
 &nbsp;
 
-3. Innan du rasteriserar attributen måste geometrin läggas i 
+3. Innan du rasteriserar attributen måste geometrin läggas i COPs texture space (vilket bara innebär att geometrin måste ligga inom -1 till 1 i X-axeln och -1 till 1 i Y-axeln). Geometrin måste även plattas ut i förhållande till dess UV-mappning. Båda dessa operationer görs med en "Rasterize Setup" COP, och i parametern "Space" ställer du in UVs.
+<img width="1698" align="right" alt="image" src="https://github.com/user-attachments/assets/bde0017b-c4d5-4fb5-9848-e11946c37994" />
+
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+4. Nu för att rasterisera attributen till bild-pixlar kopplar du in en "Rasterize Geometry" COP. 
+
+<img width="1822" align="right" alt="image" src="https://github.com/user-attachments/assets/974b7c12-0f23-4656-a0b7-c02d22cf1f21" />
