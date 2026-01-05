@@ -80,6 +80,14 @@ COPs har likt Substance Painter sätt att baka attribut från geometrier till te
 
 &nbsp;
 
-4. Nu för att rasterisera attributen till bild-pixlar kopplar du in en "Rasterize Geometry" COP. 
-
+4. Nu för att rasterisera attributen till bild-pixlar kopplar du in en "Rasterize Geometry" COP. För att lägga till nya attribut att rasterisera klickar du på plus-tecknet vid "Number of Attributes". ställer in korresponderande datatyp (i det här fallet "Mono", eftersom attributet mask är en float) och sedan skriver in "mask" i "Name".
 <img width="1822" align="right" alt="image" src="https://github.com/user-attachments/assets/974b7c12-0f23-4656-a0b7-c02d22cf1f21" />
+
+&nbsp;
+
+5. Om du vill förhandsvisa texturen som ett material på geometrin så kan du lägga ut en "Preview Material" COP, där du kopplar in geometrin från SOP Import i inputen "geo" och texturen för mask in i "basecolor".
+<img width="1407" align="right" alt="image" src="https://github.com/user-attachments/assets/50cf2f76-f0fa-4924-a650-3183837eb937" />
+
+&nbsp;
+
+6. Nu kanske du märker en del svarta linjer som ser off ut. Detta händer pga att pixlar 
