@@ -299,7 +299,7 @@ Säg att du har alla dina texture-maps, Base Color, Roughness, Normal och Displa
 
 Även ett smidigt sätt att kunna blenda olika material på textur-nivå
 
-<img width="1562" height="725" alt="image" src="https://github.com/user-attachments/assets/706eedad-6fe5-4464-934b-dac88da1c4b3" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/706eedad-6fe5-4464-934b-dac88da1c4b3" />
 
 
 ***
