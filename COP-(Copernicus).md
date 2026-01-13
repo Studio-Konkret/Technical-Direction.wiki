@@ -383,4 +383,8 @@ Då kommer detta materialet, genererat i COPs automatiskt appliceras på din geo
 
 * COPs är fortfarande relativt nytt och tenderar att vara någorlunda instabilt. I min erfarenhet börjar Houdini sluta ge respons varje 10-30 minuter. Därför ser jag till att alltid ha en tom houdini session uppe i bakgrunden så att när Houdini inte vill samarbeta så kan jag spara, stänga ner och öppna snabbt i den andra sessionen. 
 
+* Det finns inget inbyggt sätt att manipulera tiden i COPs, som t.ex. en TimeShift. 
+
+* Stamp Points COP, Scatter on Curves COP och Scatter Shapes har bara möjlighet att ta in upp till 8 olika shapes åt gången.
+
 * 
