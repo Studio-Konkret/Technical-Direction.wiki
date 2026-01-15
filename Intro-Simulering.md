@@ -17,7 +17,7 @@ Varje solver ger en möjlighet att bestämma antalet substeps. En substep betyde
 ## SOP Solvern
 
 <img src="https://github.com/user-attachments/assets/0490bfef-19c3-4953-b1b6-a7942dd06dd2" align="right" width="400">
-På SOP-nivå har du möjlighet att bygga ditt egna simuleringssystem med noden [Solver](https://www.sidefx.com/docs/houdini/nodes/sop/solver.html). Du dubbelklickar för att hoppa in i noden. Noden “Prev_Frame” innehåller all data från framen innan och Input_x hämtar in det vi stoppar in i Solverns inputs. Tänk på att om du enbart använder dig av Prev_Frame kommer solvern inte ta hänsyn till första inputens ändringar över tid, utan kommer bara använda sig av första framen. Och vice versa kommer solvern inte ta hänsyn till den tidigare framen och kommer bara ge exakt samma resultat varje frame. Detta innebär att du måste injicera data från inputen för att påverka flödet. SOP Solvern är annorlunda layoutad jämfört med DOP, eftersom den måste följa SOP-kontextens linjära flöde. 
+På SOP-nivå har du möjlighet att bygga ditt egna simuleringssystem med noden "Solver". Du dubbelklickar för att hoppa in i noden. Noden “Prev_Frame” innehåller all data från framen innan och Input_x hämtar in det vi stoppar in i Solverns inputs. Tänk på att om du enbart använder dig av Prev_Frame kommer solvern inte ta hänsyn till första inputens ändringar över tid, utan kommer bara använda sig av första framen. Och vice versa kommer solvern inte ta hänsyn till den tidigare framen och kommer bara ge exakt samma resultat varje frame. Detta innebär att du måste injicera data från inputen för att påverka flödet. SOP Solvern är annorlunda layoutad jämfört med DOP, eftersom den måste följa SOP-kontextens linjära flöde. 
 
 ## DOP Collision
 
