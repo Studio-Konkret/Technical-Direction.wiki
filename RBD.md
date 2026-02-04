@@ -1,10 +1,10 @@
 
 <img src="https://github.com/user-attachments/assets/c5a87104-44ec-4244-9628-8ae5200a6691" align="right" width="300">
 
-* **R**igid **B**ody **D**ynamics  
-* Har möjlighet att ta in packade objekt för ökad optimering  
-  * Unika namn-attribut på punkter per connected piece rekommenderas, men är obligatoriskt om du ska använda constraints.  
-  * När du använder “Pack” måste du specificera ett namnattribut för att den ska packa var fragment för sig, annars packar den hela till ett objekt. Om du använder “Assemble” för att packa så tar den automatiskt hänsyn till connected pieces.
+**R**igid **B**ody **D**ynamics används för att simulera icke-deformerande geometri för att efterlikna hårda material: betång, trä, glas etc. 
+
+Houdini:s rigid-body system föredrar ofta att geometrin är packad för att optimera simuleringen.
+
 
 &nbsp;
 
@@ -14,7 +14,7 @@
 
 ## Constraints
 
-RBD har möjlighet att använda sig av constraints för att bestämma relationen mellan geometrierna. Det finns tre typer av constaints: Glue, Soft och Hard.
+RBD har möjlighet att använda sig av constraints för att bestämma relationen mellan enskilda bitar. Det finns tre typer av constaints: Glue, Soft och Hard.
 
 **Glue** gör att bitarna hålls samman och kan inte stretcha. Ger dig även möjlighet att sätta Strength för att bestämma hur mycket constraintsen kan ansträngas innan de breakar.
 
