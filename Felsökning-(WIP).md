@@ -9,4 +9,4 @@ Felsökning i wrangles kan vara lite knepigare. De vanligaste problemen härstam
 Här kan vi se att wranglen känner av att det saknas en parentes. 
 
 ## 2. Viewport
-Houdini:s viewport kan bugga ibland. Du kan se objekt du egenetligen inte borde se, eller rent utav fel resultat. Då behöver du resetta viewporten, det 
+Houdini:s viewport kan bugga ibland. Då kan du se objekt du egenetligen inte borde se, eller rent utav fel resultat. Då behöver du resetta viewporten, vilket du kan göra genom att klicka på "Labs" tabben längst upp och klicka i "Reset viewport", om du har Labs. Om du inte har labs så kan du gå till Scene-view, stänga ner den, och sen klicka på + och lägg till en ny Scene viewer. 
