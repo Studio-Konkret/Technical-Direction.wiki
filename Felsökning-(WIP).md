@@ -7,3 +7,6 @@ I detta exempel så funkar inte vår Group SOP. Error-texten lyder "Selected bou
 Felsökning i wrangles kan vara lite knepigare. De vanligaste problemen härstammar från felaktig syntax. 
 <img width="960" alt="image" src="https://github.com/user-attachments/assets/ef8a0352-355f-4ff1-b702-831e3d86e4c6" />
 Här kan vi se att wranglen känner av att det saknas en parentes. 
+
+## 2. Viewport
+Houdini:s viewport kan bugga ibland. Du kan se objekt du egenetligen inte borde se, eller rent utav fel resultat. Då behöver du resetta viewporten, det 
