@@ -1,6 +1,6 @@
 ## Vad är en solver?
 
-Hjärnan i ett simuleringssystem kallas för en solver. Det som kännetecknar en solver är att den kan ta data från den tidigare framen för att påverka beteendet över tid. Man kan jämföra en solver med en ForLoop with Feedback, där iterationen är framenumret. I ett partikelsystem tar solvern partikelns position från förra framen och adderar med velociteten för att förflytta partikeln över tid. 
+Hjärnan i ett simuleringssystem kallas för en solver. Det som kännetecknar en solver är att den kan ta data från den tidigare framen för att påverka beteendet över tid. I ett partikelsystem tar solvern partikelns position från förra framen och adderar med velociteten för att förflytta partikeln över tid. 
 
 Majoriteten av simuleringar som sker i Houdini, sker inom DOP-kontexten.
 
