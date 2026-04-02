@@ -16,11 +16,12 @@
 * **PolyExtrude** – Extrude
 * **Polybevel** – Bevel
 * **Drawcurve** – Rita en kurva på ett plan eller geometri
+* **Curve** - Placera ut punkter till en kurva med möjlighet att gå tillbaka och flytta på punkterna
 * **Resample** – Ändra antalet punkter längst en polyline
 * **Edit** – Selecta och flytta polygoner/punkter
 * **Sweep** – Göra om en polyline till geometri
 * **Convert** – konvertera en typ av geometri till en annan tex nurbs till polys
-* **Mountian** – Enklare displacment i normalernas riktning med noise
+* **Mountian** – Enklare displacement i normalernas riktning med noise
 * **Color** – Färg, constant, slumpvis eller baserad på attribut
 * **Attribute create** – Skapa ett attribut
 * **Attribute randomize** - Ge att attribut ett slumpvis värde
